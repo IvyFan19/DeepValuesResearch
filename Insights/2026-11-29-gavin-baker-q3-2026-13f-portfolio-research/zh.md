@@ -15,8 +15,14 @@ source_urls:
     url: "https://research.deepvalues.ai/company/meta/"
   - title: "Micron Technology (MU) Stock Analysis: Neutral | DeepValues"
     url: "https://research.deepvalues.ai/company/mu/"
-youtube: []
-podcast: []
+youtube:
+  - title: "Gavin Baker Bets 38.5% on SpaceX, Cuts Micron 57%"
+    url: "https://youtu.be/abxH-SNhScU"
+    lang: "en"
+podcast:
+  - title: "Gavin Baker Bets 38.5% on SpaceX, Cuts Micron 57% | Investor Playbook"
+    url: "https://open.spotify.com/episode/2mTnW47ULCRNlPi1KorXFO"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -11,8 +11,14 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1034524/000117266126005017/0001172661-26-005017-index.htm"
   - title: "Eli Lilly and (LLY) Stock Analysis & Stance History: Neutral"
     url: "https://research.deepvalues.ai/company/lly/"
-youtube: []
-podcast: []
+youtube:
+  - title: "Polen Capital Net Sold $2.85B: Why Trim Market Darlings?"
+    url: "https://youtu.be/pFEFk8yf99E"
+    lang: "en"
+podcast:
+  - title: "Polen Capital Net Sold $2.85B: Why Trim Market Darlings? | Investor Playbook"
+    url: "https://open.spotify.com/episode/0Vkpafaru8HFA9L4YvizTy"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

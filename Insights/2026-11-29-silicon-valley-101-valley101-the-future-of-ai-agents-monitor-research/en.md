@@ -9,8 +9,14 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】"
     url: "https://www.youtube.com/watch?v=1Ogy04Rv7Wg"
-youtube: []
-podcast: []
+youtube:
+  - title: "Pokey AI: Why 95% of AI PC Workloads Still Hit the Cloud"
+    url: "https://youtu.be/W16sKz2i2ek"
+    lang: "en"
+podcast:
+  - title: "Pokey AI: Why 95% of AI PC Workloads Still Hit the Cloud"
+    url: "https://open.spotify.com/episode/5HdFzK9g2eHfb3aEF33L7c"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

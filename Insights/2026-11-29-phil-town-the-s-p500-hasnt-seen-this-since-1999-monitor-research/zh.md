@@ -11,7 +11,10 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Phil_Town"
   - title: "The S&P500 Hasn't Seen This Since 1999."
     url: "https://www.youtube.com/watch?v=xZOLp5JgJ6I"
-youtube: []
+youtube:
+  - title: "S&P 500's Top 10 Hold 42%, Beyond the 1999 Peak"
+    url: "https://youtu.be/cs8aWPV-Nwo"
+    lang: "en"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
