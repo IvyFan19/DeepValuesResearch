@@ -9,8 +9,20 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "一路“卧槽”，在湘西深山老林里体验砍柴搬柴 | 开启野生博主之路 | 大飞的日常"
     url: "https://www.youtube.com/watch?v=872jT8WulvA"
-youtube: []
-podcast: []
+youtube:
+  - title: "Hauling Wood Reveals a 3x to 6x Gap Models Miss"
+    url: "https://youtu.be/hs_qcmkoOhw"
+    lang: "en"
+  - title: "大飛扛1根、大叔扛3根：從深山搬柴看懂護城河"
+    url: "https://youtu.be/06R5A0-nO18"
+    lang: "zh"
+podcast:
+  - title: "Hauling Wood Reveals a 3x to 6x Gap Models Miss | Value Investing"
+    url: "https://open.spotify.com/episode/6mzETVkYApCTARN4wFNOUs"
+    lang: "en"
+  - title: "大飛扛1根、大叔扛3根：從深山搬柴看懂護城河｜價值投資"
+    url: "https://open.spotify.com/episode/4UD04fuzseushYUdxLLIi1"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
