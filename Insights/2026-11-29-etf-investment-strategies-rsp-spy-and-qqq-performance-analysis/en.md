@@ -7,8 +7,15 @@ tickers: ["SPY", "QQQ"]
 notebook_id: "7ddc696d-0192-40e2-ac24-7912786293de"
 source_urls:
   - title: "ETF投资策略"
-youtube: []
-podcast: []
+youtube:
+  - title: "QQQ vs RSP: 12% Real Returns, but an 83% Crash"
+    url: "https://youtu.be/4ex8wR0619s"
+    lang: "en"
+    publish_at: "2026-11-29T12:00:00Z"
+podcast:
+  - title: "QQQ vs RSP: 12% Real Returns, but an 83% Crash | Stock Market"
+    url: "https://open.spotify.com/episode/0IoIlD0QE5VhNMFJQr6iXy"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
