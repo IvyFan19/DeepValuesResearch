@@ -10,7 +10,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0001172661-26-005028"
     url: "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Abrams compra solo GFL y no vende nada: LOAR pesa 41%"
+    url: "https://open.spotify.com/episode/330o4WxwZq3F6fuRJmySfd"
+    lang: "es"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
