@@ -15,7 +15,10 @@ youtube:
   - title: "S&P 500's Top 10 Hold 42%, Beyond the 1999 Peak"
     url: "https://youtu.be/cs8aWPV-Nwo"
     lang: "en"
-podcast: []
+podcast:
+  - title: "S&P 500's Top 10 Hold 42%, Beyond the 1999 Peak | Investor Playbook"
+    url: "https://open.spotify.com/episode/3kdFO5sHh5khaVULBaIUrj"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

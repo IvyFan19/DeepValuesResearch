@@ -11,8 +11,14 @@ source_urls:
     url: "https://www.youtube.com/watch?v=CSjQp2vLXE8"
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
-youtube: []
-podcast: []
+youtube:
+  - title: "Eisman on Nvidia: Who Pays the $2 Trillion Compute Bill?"
+    url: "https://youtu.be/KxHXOgkMFSg"
+    lang: "en"
+podcast:
+  - title: "Eisman on Nvidia: Who Pays the $2 Trillion Compute Bill? | Investor Playbook"
+    url: "https://open.spotify.com/episode/0UMGiLnzq3MopDaj9vBMIZ"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

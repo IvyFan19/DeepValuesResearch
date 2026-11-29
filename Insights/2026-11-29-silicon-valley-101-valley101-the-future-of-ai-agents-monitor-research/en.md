@@ -10,10 +10,16 @@ source_urls:
   - title: "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】"
     url: "https://www.youtube.com/watch?v=1Ogy04Rv7Wg"
 youtube:
+  - title: "SpaceX AI設計師只做5%,AI智能體會摧毀企業護城河嗎？"
+    url: "https://youtu.be/fyQ0eG_bFKk"
+    lang: "zh"
   - title: "Pokey AI: Why 95% of AI PC Workloads Still Hit the Cloud"
     url: "https://youtu.be/W16sKz2i2ek"
     lang: "en"
 podcast:
+  - title: "SpaceX AI設計師只做5%,AI智能體會摧毀企業護城河嗎？"
+    url: "https://open.spotify.com/episode/1y3Z9LY5QLtD8mzaudVAbp"
+    lang: "zh"
   - title: "Pokey AI: Why 95% of AI PC Workloads Still Hit the Cloud"
     url: "https://open.spotify.com/episode/5HdFzK9g2eHfb3aEF33L7c"
     lang: "en"

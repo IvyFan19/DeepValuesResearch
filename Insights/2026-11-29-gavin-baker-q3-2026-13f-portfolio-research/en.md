@@ -19,10 +19,16 @@ youtube:
   - title: "Gavin Baker Bets 38.5% on SpaceX, Cuts Micron 57%"
     url: "https://youtu.be/abxH-SNhScU"
     lang: "en"
+  - title: "加碼Meta清倉Google：安全邊際僅剩0.4%就出場"
+    url: "https://youtu.be/Gau1gxbkXo4"
+    lang: "zh"
 podcast:
   - title: "Gavin Baker Bets 38.5% on SpaceX, Cuts Micron 57% | Investor Playbook"
     url: "https://open.spotify.com/episode/2mTnW47ULCRNlPi1KorXFO"
     lang: "en"
+  - title: "加碼Meta清倉Google：安全邊際僅剩0.4%就出場｜投資大師心法"
+    url: "https://open.spotify.com/episode/5UWruNIdCpPsGFbaDKj1mw"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
