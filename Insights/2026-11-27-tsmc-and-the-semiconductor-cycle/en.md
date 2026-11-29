@@ -8,8 +8,15 @@ notebook_id: "1914d558-e52f-428b-8dd5-f3351397b4ca"
 source_urls:
   - title: "台积电的轮回"
     url: "https://www.youtube.com/watch?v=vTfua7nmeS4"
-youtube: []
-podcast: []
+youtube:
+  - title: "Why TSMC Fell 57% While Margins Hit a 62.2% Peak"
+    url: "https://youtu.be/CtIuH9SCp18"
+    lang: "en"
+    publish_at: "2026-11-29T14:00:00Z"
+podcast:
+  - title: "Taiwan Semiconductor Manufacturing Company (TSM) — Why TSMC Fell 57% While Margins Hit a 62.2% Peak"
+    url: "https://open.spotify.com/episode/3gNKM3RlM5SLJyGEV8TIxA"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

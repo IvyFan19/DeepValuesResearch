@@ -15,10 +15,16 @@ youtube:
   - title: "Eisman on Nvidia: Who Pays the $2 Trillion Compute Bill?"
     url: "https://youtu.be/KxHXOgkMFSg"
     lang: "en"
+  - title: "輝達七成應收帳款只靠5家客戶：AI循環融資陷阱"
+    url: "https://youtu.be/GCJEtr91uJ8"
+    lang: "zh"
 podcast:
   - title: "Eisman on Nvidia: Who Pays the $2 Trillion Compute Bill? | Investor Playbook"
     url: "https://open.spotify.com/episode/0UMGiLnzq3MopDaj9vBMIZ"
     lang: "en"
+  - title: "輝達七成應收帳款只靠5家客戶：AI循環融資陷阱｜投資大師心法"
+    url: "https://open.spotify.com/episode/3rRh0acQouNEm5DtIAcrjX"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

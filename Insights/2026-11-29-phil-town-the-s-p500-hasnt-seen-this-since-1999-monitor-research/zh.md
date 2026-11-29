@@ -15,10 +15,16 @@ youtube:
   - title: "S&P 500's Top 10 Hold 42%, Beyond the 1999 Peak"
     url: "https://youtu.be/cs8aWPV-Nwo"
     lang: "en"
+  - title: "標普500假分散：前十大佔42%，高過1999泡沫"
+    url: "https://youtu.be/xO4t8s07OAg"
+    lang: "zh"
 podcast:
   - title: "S&P 500's Top 10 Hold 42%, Beyond the 1999 Peak | Investor Playbook"
     url: "https://open.spotify.com/episode/3kdFO5sHh5khaVULBaIUrj"
     lang: "en"
+  - title: "標普500假分散：前十大佔42%，高過1999泡沫｜投資大師心法"
+    url: "https://open.spotify.com/episode/42zbpHIPVuYLL0qwZpQ7Yr"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
