@@ -45,6 +45,9 @@ podcast:
   - title: "META 주식 수 52,113% 늘리고 MRK 62% 줄인 Bill Nygren"
     url: "https://open.spotify.com/episode/4c4qYu8fe168PYRAAy2L0C"
     lang: "ko"
+  - title: "Nygren砸17.6億美元買Meta、砍默克62%，跟單卻有陷阱｜投資大師心法"
+    url: "https://open.spotify.com/episode/388k5ZOFjT2Vyy7o5M33jp"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
