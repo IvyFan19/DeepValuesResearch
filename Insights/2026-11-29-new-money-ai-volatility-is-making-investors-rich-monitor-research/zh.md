@@ -10,7 +10,13 @@ source_urls:
   - title: "Is Extreme AI Volatility Creating a Generational Buying Opportunity?"
     url: "https://www.youtube.com/watch?v=ZGJSxVq8bHo"
 youtube: []
-podcast: []
+podcast:
+  - title: "Nvidia Fell 50%, Then Added $1T in a Day: Buffett's View"
+    url: "https://open.spotify.com/episode/2HggkiX8y3R4Wv0bLnMVUM"
+    lang: "en"
+  - title: "輝達市值腰斬後單日暴增近1兆美元，護城河是黃仁勳嗎｜投資大師心法"
+    url: "https://open.spotify.com/episode/0JxrNPM0nzseRkIrkpeBGr"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
