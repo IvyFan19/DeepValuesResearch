@@ -11,6 +11,12 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.htm"
 youtube: []
 podcast:
+  - title: "David Abrams、資産12.2%減でも新規はGFLだけ"
+    url: "https://open.spotify.com/episode/1EMSEVleVubNqwVABPSn2j"
+    lang: "ja"
+  - title: "Abrams põe só US$ 99,3 mi em GFL e mantém 41% em LOAR"
+    url: "https://open.spotify.com/episode/4fMH91CJFVMZNMmtDRmuxT"
+    lang: "pt"
   - title: "Abrams compra solo GFL y no vende nada: LOAR pesa 41%"
     url: "https://open.spotify.com/episode/330o4WxwZq3F6fuRJmySfd"
     lang: "es"
