@@ -12,10 +12,16 @@ source_urls:
   - title: "Eli Lilly and (LLY) Stock Analysis & Stance History: Neutral"
     url: "https://research.deepvalues.ai/company/lly/"
 youtube:
+  - title: "禮來砍45%、輝達砍26%:600億美元巨頭為何賣愛股"
+    url: "https://youtu.be/UmO2HzSlnro"
+    lang: "zh"
   - title: "Polen Capital Net Sold $2.85B: Why Trim Market Darlings?"
     url: "https://youtu.be/pFEFk8yf99E"
     lang: "en"
 podcast:
+  - title: "禮來砍45%、輝達砍26%:600億美元巨頭為何賣愛股｜投資大師心法"
+    url: "https://open.spotify.com/episode/4ehLyWAEUAaiajDKWjKJcT"
+    lang: "zh"
   - title: "Polen Capital Net Sold $2.85B: Why Trim Market Darlings? | Investor Playbook"
     url: "https://open.spotify.com/episode/0Vkpafaru8HFA9L4YvizTy"
     lang: "en"
