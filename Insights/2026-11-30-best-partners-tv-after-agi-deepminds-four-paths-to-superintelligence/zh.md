@@ -14,6 +14,9 @@ podcast:
   - title: "DeepMind's Four Paths to ASI: Compute Up 10 Billion-Fold?"
     url: "https://open.spotify.com/episode/3B35PVaFKmBe0yPioEZOuZ"
     lang: "en"
+  - title: "DeepMind研究者推演：十億美元的腦力工作，十年後只要一千美元？｜AI 前沿"
+    url: "https://open.spotify.com/episode/09fpJ0m8xkxxOelLeLm1Zl"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
