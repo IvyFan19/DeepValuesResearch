@@ -29,6 +29,9 @@ podcast:
   - title: "Abrams compra solo GFL y no vende nada: LOAR pesa 41%"
     url: "https://open.spotify.com/episode/330o4WxwZq3F6fuRJmySfd"
     lang: "es"
+  - title: "David Abrams把41%組合押在LOAR，本季只新買GFL｜投資大師心法"
+    url: "https://open.spotify.com/episode/5zAfMTYUjyC2epKr4Q6Fnb"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
