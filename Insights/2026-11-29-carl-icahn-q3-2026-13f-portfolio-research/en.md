@@ -15,6 +15,9 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
 youtube: []
 podcast:
+  - title: "Icahn Sold More Than He Bought, Yet IEP Hit 47.2% | Investor Playbook"
+    url: "https://open.spotify.com/episode/3l2NpIF46PmJq6LUBIHDNO"
+    lang: "en"
   - title: "Icahn sube su 13F a $9.43B pero vende más de lo que compra"
     url: "https://open.spotify.com/episode/1OWJ8g2E9xkmmVwrCCAxIv"
     lang: "es"
