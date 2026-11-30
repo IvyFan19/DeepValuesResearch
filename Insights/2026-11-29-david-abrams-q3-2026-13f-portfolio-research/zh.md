@@ -9,7 +9,18 @@ source_urls:
   - title: "DEEPVALUES 13F WORKSHEET: David Abrams (Abrams Ca…"
   - title: "EDGAR Filing Documents for 0001172661-26-005028"
     url: "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.htm"
-youtube: []
+youtube:
+  - title: "David Abrams Buys GFL: $99.3M New Stake, Zero Sales"
+    url: "https://youtu.be/lRNq4dHec1c"
+    lang: "en"
+    publish_at: "2026-11-30T22:00:00Z"
+  - title: "David Abrams、資産12.2%減でも新規はGFLだけ"
+    url: "https://youtu.be/-46zQk6ZBB8"
+    lang: "ja"
+  - title: "David Abrams把41%組合押在LOAR，本季只新買GFL"
+    url: "https://youtu.be/c1d5vSYlo4Y"
+    lang: "zh"
+    publish_at: "2026-11-30T12:15:00Z"
 podcast:
   - title: "David Abrams Buys GFL: $99.3M New Stake, Zero Sales | Investor Playbook"
     url: "https://open.spotify.com/episode/5CMYr3s1lpqX1t1OTB0Lqu"

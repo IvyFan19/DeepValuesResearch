@@ -29,6 +29,10 @@ youtube:
   - title: "META 주식 수 52,113% 늘리고 MRK 62% 줄인 Bill Nygren"
     url: "https://youtu.be/UPxYUxR8z-I"
     lang: "ko"
+  - title: "Nygren砸17.6億美元買Meta、砍默克62%，跟單卻有陷阱"
+    url: "https://youtu.be/RpKATtyidUQ"
+    lang: "zh"
+    publish_at: "2026-12-01T08:00:00Z"
 podcast:
   - title: "Nygren Buys Meta, Cuts Merck 62%: Which Is Cheaper? | Investor Playbook"
     url: "https://open.spotify.com/episode/6Bg8F9gWdrc8TZL1pgyZzg"

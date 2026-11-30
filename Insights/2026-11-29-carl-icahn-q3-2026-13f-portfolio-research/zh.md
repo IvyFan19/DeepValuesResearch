@@ -13,7 +13,13 @@ source_urls:
   - title: "DEEPVALUES 13F WORKSHEET: Carl Icahn (Icahn Capit…"
   - title: "EDGAR Filing Documents for 0001539497-26-002964"
     url: "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
-youtube: []
+youtube:
+  - title: "Carl Icahn、売り越しでも報告ロングは94.3億ドルへ増加"
+    url: "https://youtu.be/Ih6zNXI5efE"
+    lang: "ja"
+  - title: "卡爾伊坎47.2%押自家IEP，為何清倉電力股AEP"
+    url: "https://youtu.be/zwXQlMdvE1s"
+    lang: "zh"
 podcast:
   - title: "Icahn Sold More Than He Bought, Yet IEP Hit 47.2% | Investor Playbook"
     url: "https://open.spotify.com/episode/3l2NpIF46PmJq6LUBIHDNO"

@@ -14,6 +14,10 @@ youtube:
     url: "https://youtu.be/J9A8QpIVWsc"
     lang: "en"
     publish_at: "2026-11-30T14:00:00Z"
+  - title: "輝達市值腰斬後單日暴增近1兆美元，護城河是黃仁勳嗎"
+    url: "https://youtu.be/g8a_fgnA2Tg"
+    lang: "zh"
+    publish_at: "2026-12-01T04:30:00Z"
 podcast:
   - title: "Nvidia Fell 50%, Then Added $1T in a Day: Buffett's View"
     url: "https://open.spotify.com/episode/2HggkiX8y3R4Wv0bLnMVUM"
