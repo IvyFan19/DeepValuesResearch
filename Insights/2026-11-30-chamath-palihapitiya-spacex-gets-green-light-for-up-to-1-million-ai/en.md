@@ -10,7 +10,10 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "SpaceX Gets Green Light for Up to 1 Million AI Data Center Satellites"
 youtube: []
-podcast: []
+podcast:
+  - title: "SpaceX Wins Approval for Up to 1 Million AI Satellites | Investor Playbook"
+    url: "https://open.spotify.com/episode/2YzAMqP6epUvH4g7I2fkhn"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
