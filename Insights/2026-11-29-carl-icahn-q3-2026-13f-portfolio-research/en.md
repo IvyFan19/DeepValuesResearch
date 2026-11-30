@@ -30,6 +30,9 @@ podcast:
   - title: "Carl Icahn: portfólio vai a $9,43 bi, mas ele vendeu mais"
     url: "https://open.spotify.com/episode/0Vci6vJJwoEujv8fr7HAkJ"
     lang: "pt"
+  - title: "卡爾伊坎47.2%押自家IEP，為何清倉電力股AEP｜投資大師心法"
+    url: "https://open.spotify.com/episode/0rWUgYz8ClZ7QdA8FpSaX8"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
