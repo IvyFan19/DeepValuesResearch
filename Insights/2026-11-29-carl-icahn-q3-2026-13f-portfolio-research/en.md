@@ -14,7 +14,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0001539497-26-002964"
     url: "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Icahn sube su 13F a $9.43B pero vende más de lo que compra"
+    url: "https://open.spotify.com/episode/1OWJ8g2E9xkmmVwrCCAxIv"
+    lang: "es"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

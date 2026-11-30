@@ -11,6 +11,9 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.htm"
 youtube: []
 podcast:
+  - title: "David Abrams kauft nur GFL: 99,3 Mio. $, kein Verkauf"
+    url: "https://open.spotify.com/episode/1bHqo4LHgwpeOkhAt93CNK"
+    lang: "de"
   - title: "David Abrams, 새 종목은 GFL 하나뿐입니다... LOAR 비중 41%"
     url: "https://open.spotify.com/episode/4mADfOBRhscxqOBy4gBwBB"
     lang: "ko"

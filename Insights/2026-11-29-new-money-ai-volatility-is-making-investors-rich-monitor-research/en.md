@@ -9,7 +9,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Is Extreme AI Volatility Creating a Generational Buying Opportunity?"
     url: "https://www.youtube.com/watch?v=ZGJSxVq8bHo"
-youtube: []
+youtube:
+  - title: "Nvidia Fell 50%, Then Added $1T in a Day: Buffett's View"
+    url: "https://youtu.be/J9A8QpIVWsc"
+    lang: "en"
+    publish_at: "2026-11-30T14:00:00Z"
 podcast:
   - title: "Nvidia Fell 50%, Then Added $1T in a Day: Buffett's View"
     url: "https://open.spotify.com/episode/2HggkiX8y3R4Wv0bLnMVUM"
