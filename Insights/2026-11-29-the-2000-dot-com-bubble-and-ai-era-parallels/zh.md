@@ -8,8 +8,15 @@ notebook_id: "3865a69d-c850-4383-bb42-ad79c1c94446"
 source_urls:
   - title: "【2000年網路泡沫的投資人真的比較笨嗎？】2026.11.28-John 林睿閎 分析師"
     url: "https://www.youtube.com/watch?v=RTHz0UW4Mig"
-youtube: []
-podcast: []
+youtube:
+  - title: "Cisco Kept Growing, Stock Fell 90%: Is AI the Same Trap?"
+    url: "https://youtu.be/2e1nC_9Phb8"
+    lang: "en"
+    publish_at: "2026-12-01T22:00:00Z"
+podcast:
+  - title: "Cisco Kept Growing, Stock Fell 90%: Is AI the Same Trap? | Stock Market"
+    url: "https://open.spotify.com/episode/6Uk0BTEdRkYxKw0d8d1Bk6"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
