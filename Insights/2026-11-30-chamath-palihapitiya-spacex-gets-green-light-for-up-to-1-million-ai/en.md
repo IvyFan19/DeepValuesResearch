@@ -9,7 +9,11 @@ source_urls:
   - title: "Chamath Palihapitiya - Wikipedia"
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "SpaceX Gets Green Light for Up to 1 Million AI Data Center Satellites"
-youtube: []
+youtube:
+  - title: "SpaceX Wins Approval for Up to 1 Million AI Satellites"
+    url: "https://youtu.be/nkjI9W2VBYU"
+    lang: "en"
+    publish_at: "2026-12-01T14:00:00Z"
 podcast:
   - title: "SpaceX Wins Approval for Up to 1 Million AI Satellites | Investor Playbook"
     url: "https://open.spotify.com/episode/2YzAMqP6epUvH4g7I2fkhn"
