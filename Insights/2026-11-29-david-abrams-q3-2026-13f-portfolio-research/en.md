@@ -11,6 +11,9 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.htm"
 youtube: []
 podcast:
+  - title: "David Abrams Buys GFL: $99.3M New Stake, Zero Sales | Investor Playbook"
+    url: "https://open.spotify.com/episode/5CMYr3s1lpqX1t1OTB0Lqu"
+    lang: "en"
   - title: "David Abrams kauft nur GFL: 99,3 Mio. $, kein Verkauf"
     url: "https://open.spotify.com/episode/1bHqo4LHgwpeOkhAt93CNK"
     lang: "de"
