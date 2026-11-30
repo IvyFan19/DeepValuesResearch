@@ -14,6 +14,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0001539497-26-002964"
     url: "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/0001539497-26-002964-index.htm"
 youtube:
+  - title: "Icahn Sold More Than He Bought, Yet IEP Hit 47.2%"
+    url: "https://youtu.be/kBI6Xag67KQ"
+    lang: "en"
+    publish_at: "2026-12-01T17:30:00Z"
   - title: "Carl Icahn、売り越しでも報告ロングは94.3億ドルへ増加"
     url: "https://youtu.be/Ih6zNXI5efE"
     lang: "ja"
