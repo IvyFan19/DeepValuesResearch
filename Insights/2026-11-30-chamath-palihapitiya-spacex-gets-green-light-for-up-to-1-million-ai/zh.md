@@ -14,6 +14,10 @@ youtube:
     url: "https://youtu.be/nkjI9W2VBYU"
     lang: "en"
     publish_at: "2026-12-01T14:00:00Z"
+  - title: "SpaceX百萬顆AI衛星獲准，178億美元送股是稀釋還是護城河"
+    url: "https://youtu.be/6jINZ6D6T-U"
+    lang: "zh"
+    publish_at: "2026-12-02T04:30:00Z"
 podcast:
   - title: "SpaceX Wins Approval for Up to 1 Million AI Satellites | Investor Playbook"
     url: "https://open.spotify.com/episode/2YzAMqP6epUvH4g7I2fkhn"
