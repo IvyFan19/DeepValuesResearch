@@ -9,7 +9,11 @@ source_urls:
   - title: "AGI之后：DeepMind的四条超级智能路径 | ​AGI | ASI | DeepMind | 认知工业化 | 递归自我改进 | AI智能体 | Scaling Law | AI治理 | 能力悬置"
     url: "https://www.youtube.com/watch?v=AT6sHzP4WPM"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "DeepMind研究者推演：十億美元的腦力工作，十年後只要一千美元？"
+    url: "https://youtu.be/XDuE6BrHiSA"
+    lang: "zh"
+    publish_at: "2026-12-02T08:00:00Z"
 podcast:
   - title: "DeepMind's Four Paths to ASI: Compute Up 10 Billion-Fold?"
     url: "https://open.spotify.com/episode/3B35PVaFKmBe0yPioEZOuZ"
