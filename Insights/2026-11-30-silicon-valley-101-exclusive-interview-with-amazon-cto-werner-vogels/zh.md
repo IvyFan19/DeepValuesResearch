@@ -10,6 +10,10 @@ source_urls:
   - title: "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】"
     url: "https://www.youtube.com/watch?v=ptwS_o3JcRg"
 youtube:
+  - title: "Amazon's CTO on the 12-Hour Outage That Built AWS"
+    url: "https://youtu.be/7LNn_PHYGek"
+    lang: "en"
+    publish_at: "2026-12-02T17:30:00Z"
   - title: "亞馬遜2026年預計砸2200億美元：技術長為何不追最強AI模型"
     url: "https://youtu.be/rpSxOfGr_6w"
     lang: "zh"
