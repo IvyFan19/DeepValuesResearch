@@ -9,7 +9,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "为什么 AI 让 DHH 每天工作 16 小时 | DHH | Omarchy | 智能体 | 操作系统 | Linux桌面 | AI编程 | 开放权重 | 超级智能 | Ruby on Rails"
     url: "https://www.youtube.com/watch?v=Yw0DbUoNsgo"
-youtube: []
+youtube:
+  - title: "DHH's 16-Hour Days: Why AI Is Erasing Software Moats"
+    url: "https://youtu.be/ciuXUzbJyNg"
+    lang: "en"
+    publish_at: "2026-12-02T22:00:00Z"
 podcast:
   - title: "Adobe花近15年打造的Lightroom,AI只用14天復刻"
     url: "https://open.spotify.com/episode/6V97cAehrJFdXU1PGltzok"
