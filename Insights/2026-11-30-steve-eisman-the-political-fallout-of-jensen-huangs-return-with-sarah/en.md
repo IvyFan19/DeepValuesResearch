@@ -16,6 +16,9 @@ podcast:
   - title: "Nvidia After Huang's Return: Up to 20% AI Slowdown, Not 80% | Investor Playbook"
     url: "https://open.spotify.com/episode/4eEsxI509qCj4gFVmNZqQ1"
     lang: "en"
+  - title: "州長喊停AI資料中心：建設放緩10%到20%，不是崩盤｜投資大師心法"
+    url: "https://open.spotify.com/episode/1k8S6UyPSW7JrvJmiJvo2t"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

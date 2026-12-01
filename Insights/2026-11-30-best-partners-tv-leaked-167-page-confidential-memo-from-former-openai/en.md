@@ -10,7 +10,13 @@ source_urls:
   - title: "前OpenAI研究员167页保密信泄露 | AGI | OpenAI | Anthropic | 利奥波德·阿申布伦纳 | 递归式自我改进 | 保密信泄露 | 对冲基金 | 爆仓复盘 | AI泡沫"
     url: "https://www.youtube.com/watch?v=NfdY56uW6mw"
 youtube: []
-podcast: []
+podcast:
+  - title: "Aschenbrenner's AI Memo: Anthropic Code Output Up 45x"
+    url: "https://open.spotify.com/episode/6zjyFRaEqlsEMT1Sy9J1FO"
+    lang: "en"
+  - title: "前OpenAI研究員看懂AI，基金卻從高點回撤67%"
+    url: "https://open.spotify.com/episode/6NmsoJGwQBM14APWavnvMZ"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
