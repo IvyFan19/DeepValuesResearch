@@ -12,6 +12,10 @@ source_urls:
   - title: "The Political Fallout of Jensen Huang's Return with Sarah Bianchi | The Real Eisman Playbook Ep 86"
     url: "https://www.youtube.com/watch?v=EOV75zYMdmA"
 youtube:
+  - title: "Nvidia After Huang's Return: Up to 20% AI Slowdown, Not 80%"
+    url: "https://youtu.be/O4L7BefGP4Y"
+    lang: "en"
+    publish_at: "2026-12-02T14:00:00Z"
   - title: "州長喊停AI資料中心：建設放緩10%到20%，不是崩盤"
     url: "https://youtu.be/L0XjyFpU4Iw"
     lang: "zh"

@@ -10,7 +10,10 @@ source_urls:
   - title: "为什么 AI 让 DHH 每天工作 16 小时 | DHH | Omarchy | 智能体 | 操作系统 | Linux桌面 | AI编程 | 开放权重 | 超级智能 | Ruby on Rails"
     url: "https://www.youtube.com/watch?v=Yw0DbUoNsgo"
 youtube: []
-podcast: []
+podcast:
+  - title: "DHH's 16-Hour Days: Why AI Is Erasing Software Moats"
+    url: "https://open.spotify.com/episode/3CxtvhworXEYakOa5EfevD"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
