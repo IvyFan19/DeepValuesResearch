@@ -11,6 +11,9 @@ source_urls:
     url: "https://www.youtube.com/watch?v=Yw0DbUoNsgo"
 youtube: []
 podcast:
+  - title: "Adobe花近15年打造的Lightroom,AI只用14天復刻"
+    url: "https://open.spotify.com/episode/6V97cAehrJFdXU1PGltzok"
+    lang: "zh"
   - title: "DHH's 16-Hour Days: Why AI Is Erasing Software Moats"
     url: "https://open.spotify.com/episode/3CxtvhworXEYakOa5EfevD"
     lang: "en"
