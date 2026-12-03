@@ -18,7 +18,13 @@ youtube:
     url: "https://youtu.be/48MOplK1gTI"
     lang: "zh"
     publish_at: "2026-12-04T08:00:00Z"
-podcast: []
+podcast:
+  - title: "Robot AI at $100 an Hour: Why Humans Still Cost Less"
+    url: "https://open.spotify.com/episode/1Fqx8WX88p5MJx3cO2KFMp"
+    lang: "en"
+  - title: "世界動作模型生成10秒影片要30美分：為何比僱人還貴"
+    url: "https://open.spotify.com/episode/6MRV1ulg3Vg8b8F83R8pNN"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

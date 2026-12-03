@@ -7,7 +7,10 @@ tickers: []
 notebook_id: "d33dac98-fe8f-416d-bb17-6421c5545d16"
 source_urls: []
 youtube: []
-podcast: []
+podcast:
+  - title: "輝達、Anthropic的算術題：AI砸4兆到5兆美元只換回3000億營收｜美股市場"
+    url: "https://open.spotify.com/episode/1zPsUXnIcZFtwYXiZgSlJb"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

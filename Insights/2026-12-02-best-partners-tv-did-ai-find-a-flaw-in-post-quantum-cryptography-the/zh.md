@@ -10,7 +10,10 @@ source_urls:
     url: "https://www.youtube.com/watch?v=X1chTdTHC2s"
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube: []
-podcast: []
+podcast:
+  - title: "Claude's 541 Pages of Math Find a Post-Quantum Flaw | AI Explained"
+    url: "https://open.spotify.com/episode/0b6W8ZnvcTtZQhhKZysaqQ"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

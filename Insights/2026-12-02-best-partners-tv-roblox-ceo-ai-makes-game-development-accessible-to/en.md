@@ -14,6 +14,9 @@ podcast:
   - title: "Roblox（RBLX）：Roblox股價暴跌逾17%:AI遊戲大爆發，玩家卻在流失"
     url: "https://open.spotify.com/episode/1dEZQclgZJYzK3Wa9eNx2L"
     lang: "zh"
+  - title: "Roblox (RBLX) — Why Roblox Tanked Its Own Stock 17% to Survive AI"
+    url: "https://open.spotify.com/episode/4g5I2hJ2lI8jYegGkggvvb"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
