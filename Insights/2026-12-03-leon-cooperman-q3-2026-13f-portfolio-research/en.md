@@ -11,6 +11,9 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/898202/000094562126001417/0000945621-26-001417-index.htm"
 youtube: []
 podcast:
+  - title: "Ashland: Cooperman sube 82% en acciones; ¿cuánto vale hoy?"
+    url: "https://open.spotify.com/episode/49FzlxW3FnGvdEpi9NGxe3"
+    lang: "es"
   - title: "Leon Cooperman Adds 82% to Ashland, Now 35% Above Our Value | Investor Playbook"
     url: "https://open.spotify.com/episode/6hQInctVRNTQ4dWxwGZZmo"
     lang: "en"
