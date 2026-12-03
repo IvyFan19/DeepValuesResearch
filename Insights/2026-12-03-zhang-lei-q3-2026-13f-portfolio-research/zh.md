@@ -8,9 +8,18 @@ notebook_id: "72359eff-4a5b-4b7a-b38a-3a0d8e143cfb"
 source_urls: []
 youtube: []
 podcast:
+  - title: "Zhang Lei: carteira nos EUA salta 85% para US$ 1,54 bi"
+    url: "https://open.spotify.com/episode/4F8bu0KK4WulkB8f23U6yP"
+    lang: "pt"
   - title: "Zhang Lei Raised Alibaba Shares 1,254%, PDD 789% | Investor Playbook"
     url: "https://open.spotify.com/episode/4osEh1sMmVDfQD5zBRv5C0"
     lang: "en"
+  - title: "Zhang LeiのHillhouse、米国株85.1%増 PDDとBABAに集中"
+    url: "https://open.spotify.com/episode/1kGrxAGU67khvLX64kpZob"
+    lang: "ja"
+  - title: "Zhang Lei HHLR, 15.4억 달러로 85.1% 불린 중국주 베팅"
+    url: "https://open.spotify.com/episode/356lW90chQxb1kS6NVk1rV"
+    lang: "ko"
   - title: "張磊加碼阿里1254%，照抄他的13F年化卻僅3.4%｜投資大師心法"
     url: "https://open.spotify.com/episode/1Np1NdXTP3GAIOJyrkhzxG"
     lang: "zh"
