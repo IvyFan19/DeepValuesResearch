@@ -14,7 +14,10 @@ source_urls:
   - title: "Document"
     url: "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Salesforce (CRM) — Salesforce Spent $25B on Buybacks While Debt Hit $39.3B"
+    url: "https://open.spotify.com/episode/6KUGAhoWZjDfvtbsgHBmu6"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
