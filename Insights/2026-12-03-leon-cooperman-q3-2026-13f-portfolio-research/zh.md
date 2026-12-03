@@ -10,7 +10,13 @@ source_urls:
   - title: "EDGAR Filing Documents for 0000945621-26-001417"
     url: "https://www.sec.gov/Archives/edgar/data/898202/000094562126001417/0000945621-26-001417-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Leon Cooperman Adds 82% to Ashland, Now 35% Above Our Value | Investor Playbook"
+    url: "https://open.spotify.com/episode/6hQInctVRNTQ4dWxwGZZmo"
+    lang: "en"
+  - title: "庫珀曼加碼Ashland 82%，股價卻比估算價值高35%｜投資大師心法"
+    url: "https://open.spotify.com/episode/3usP89TyXW8Z2BIgc1NdkX"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
