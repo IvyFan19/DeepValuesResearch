@@ -8,9 +8,7 @@ Ticker: BRK.A / BRK.B
 
 Current Price (Class B): \~$497.00
 
-Recommendation: HOLD / ACCUMULATE ON WEAKNESS (&lt; 1.4x Book)
-
-Estimated Intrinsic Value (Class B): $475 - $515
+Our estimate of intrinsic value (Class B): $475 - $515 per share as of December 12, 2025 (two-column method: investments per share plus pre-tax operating earnings per share at a multiple; see Section 6)
 
 Risk Profile: Low (Solvency) / Medium (Inflation/Execution)
 
@@ -32,7 +30,7 @@ Our analysis reveals a divergence between the company's accounting metrics and i
 
 4.  **The Insurance Savior:** The insurance segment, led by GEICO and Reinsurance, has delivered spectacular short-term results, masking weaknesses elsewhere. However, a forensic look at GEICO’s combined ratio improvement reveals it is driven largely by slashing advertising and expenses rather than structural growth, a strategy that risks long-term market share erosion to Progressive.<sup>6</sup>
 
-This report recommends a **HOLD** rating. Berkshire is the ultimate "stay rich" vehicle, offering unparalleled downside protection. However, at current valuations, the "get rich" phase is mathematically constrained by the law of large numbers and the sheer size of the undeployed capital base.
+Berkshire is the ultimate "stay rich" vehicle, offering unparalleled downside protection. However, at current valuations, the "get rich" phase is mathematically constrained by the law of large numbers and the sheer size of the undeployed capital base.
 
 ## 2. Investment Philosophy and Forensic Framework
 
@@ -277,7 +275,7 @@ Post-Buffett, the voting control of the Class A shares will dissipate over time 
 
 4.  **Derating of Apple:** If Apple stagnates (zero growth) and its multiple compresses from 30x to 15x, roughly $60-$70 billion of Berkshire’s book value evaporates.
 
-## 9. Conclusion and Recommendation
+## 9. Conclusion
 
 **Berkshire Hathaway is currently a "Savings Account with a Call Option."**
 
@@ -285,13 +283,13 @@ The forensic analysis confirms that the company is managed with unimpeachable di
 
 However, safety comes at a price. At \~1.55x Book and trading near our intrinsic value estimate of $512, the stock is not a bargain. The "Buffett Premium" is still priced in.
 
-**Recommendation:**
+**What the numbers say (as of December 12, 2025):**
 
--   **HOLD:** For existing investors, BRK remains a core portfolio ballast.
+-   **Price vs. estimate:** at \~$497 the Class B shares traded at roughly 97% of our $512 central estimate of intrinsic value (range $475 - $515), about 1.55x book value.
 
--   **ACCUMULATE ON WEAKNESS:** We advise initiating or adding to positions only if the price/book ratio compresses toward **1.35x - 1.4x** (approx. **$450 - $465** per Class B share).
+-   **Book-value reference:** a price/book ratio of 1.35x - 1.4x corresponds to approximately $450 - $465 per Class B share in this report's figures.
 
--   **WATCH:** The resumption of share buybacks will be the "all-clear" signal from management that value has returned. Until then, patience is the only edge.
+-   **Buybacks:** Berkshire repurchased no shares in Q3 2025; its buyback policy allows repurchases only when the price is below management's view of intrinsic value, so a resumption of buybacks would be a signal worth noting.
 
 **Report Data Summary (Class B)**
 

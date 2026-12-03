@@ -2,7 +2,7 @@
 
 ## 1. Executive Summary: The Asymmetric Opportunity in a Dislocated Market
 
-**Investment Rating: STRONG BUY (Deep Value)** **Target Horizon: 3–5 Years** **Risk Profile: High (Geopolitical/Regulatory)**
+**Time horizon of the analysis: 3–5 years** **Risk profile: High (geopolitical/regulatory)**
 
 As of late 2025, JD.com presents one of the most compelling deep value distortions in the global large-cap equity universe. The market’s prevailing narrative characterizes JD.com as a legacy e-commerce operator facing existential stagnation amidst China’s macroeconomic deceleration and fierce competition from discount-centric disruptors like PDD Holdings. However, a forensic examination of the company’s Q3 2025 financial performance, structural transformation, and capital allocation strategy reveals a fundamentally different reality. JD.com is not merely a retailer; it is a cash-generative supply chain utility that has successfully transitioned from a capital-intensive investment cycle to a harvest phase, offering a margin of safety that is exceptionally rare in the technology sector.
 

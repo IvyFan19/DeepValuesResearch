@@ -10,7 +10,7 @@ However, these opportunities are balanced by significant risks. The regulatory o
 
 The Discounted Cash Flow (DCF) analysis yields a base case intrinsic value of $115 per share, suggesting a modest upside from the current trading price. The bull case, which assumes faster global adoption and continued margin expansion, indicates a value of $145, while the bear case, which models a severe regulatory crackdown on PFOF, results in a value of $70.
 
-**Recommendation: HOLD.** The current market price appears to fairly balance the company's impressive operational momentum and long-term growth potential against the substantial and binary regulatory risks. While the fundamental trajectory is positive, the lack of a significant margin of safety and the unresolved regulatory questions prevent a more bullish rating at this time. A more favorable entry point or increased clarity on the US regulatory front would be required to upgrade the recommendation.
+**Assessment:** The market price at the time of writing appears to fairly balance the company's operational momentum and long-term growth potential against substantial and binary regulatory risks. The fundamental trajectory is positive, but the price offers no significant margin of safety against the $115 base-case intrinsic value, and the US regulatory questions are unresolved.
 
 **12-Month Price Target: $115.00**
 
