@@ -9,7 +9,11 @@ source_urls:
   - title: "AI时代只剩10家超级巨头，回购等于承认没方向​ | Anthropic上市 | 英伟达 | 黄仁勋 | 开源模型 | 垂直整合 | 股票回购 | 自由现金流 | AI智能体 | 科技股 | IPO"
     url: "https://www.youtube.com/watch?v=owh1lyvfFRk"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "輝達30天蒸發2兆美元，Anthropic同日以2兆美元估值上市"
+    url: "https://youtu.be/eduLVvuG820"
+    lang: "zh"
+    publish_at: "2026-12-04T12:15:00Z"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
