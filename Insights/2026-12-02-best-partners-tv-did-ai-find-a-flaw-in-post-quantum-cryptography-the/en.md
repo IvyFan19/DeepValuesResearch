@@ -11,6 +11,9 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube: []
 podcast:
+  - title: "Anthropic的AI找出後量子密碼破綻：需2的1000次方次運算"
+    url: "https://open.spotify.com/episode/333oxMr88H9Im8MLywlEFU"
+    lang: "zh"
   - title: "Claude's 541 Pages of Math Find a Post-Quantum Flaw | AI Explained"
     url: "https://open.spotify.com/episode/0b6W8ZnvcTtZQhhKZysaqQ"
     lang: "en"

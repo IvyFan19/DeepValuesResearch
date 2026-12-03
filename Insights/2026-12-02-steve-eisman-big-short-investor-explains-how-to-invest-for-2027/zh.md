@@ -12,7 +12,13 @@ source_urls:
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
 youtube: []
-podcast: []
+podcast:
+  - title: "Steve Eisman: AI Echoes 1999 as Google Plans $200B Capex | Investor Playbook"
+    url: "https://open.spotify.com/episode/3PvgPfcvCJV3QVnuYFaIpm"
+    lang: "en"
+  - title: "大賣空Eisman:AI支出佔美國GDP成長至少50%，重演1999?｜投資大師心法"
+    url: "https://open.spotify.com/episode/5YpTBpK7GyjgxPNA5aJORb"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

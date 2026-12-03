@@ -18,6 +18,9 @@ podcast:
   - title: "Salesforce (CRM) — Salesforce Spent $25B on Buybacks While Debt Hit $39.3B"
     url: "https://open.spotify.com/episode/6KUGAhoWZjDfvtbsgHBmu6"
     lang: "en"
+  - title: "Salesforce（CRM）：Salesforce舉債買回250億美元庫藏股…"
+    url: "https://open.spotify.com/episode/1D9Wk0AZkbQgss08qfFNSg"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
