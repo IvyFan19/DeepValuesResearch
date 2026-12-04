@@ -14,6 +14,9 @@ podcast:
   - title: "Ferrari Says No to Billionaires: 30% Operating Margins | Investor Playbook"
     url: "https://open.spotify.com/episode/27JLbOCGolePRbe4qj6FQR"
     lang: "en"
+  - title: "法拉利退回富豪100萬美元支票：營業利潤率近30%，福斯僅3%｜投資大師心法"
+    url: "https://open.spotify.com/episode/2DkyGNZ07hxrwhKi8qqdzL"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
