@@ -10,7 +10,10 @@ source_urls:
   - title: "法拉利：把富豪变乙方，年销仅一万多辆，凭什么这么值钱？"
     url: "https://www.youtube.com/watch?v=eHgIIDqSOUE"
 youtube: []
-podcast: []
+podcast:
+  - title: "Ferrari Says No to Billionaires: 30% Operating Margins | Investor Playbook"
+    url: "https://open.spotify.com/episode/27JLbOCGolePRbe4qj6FQR"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

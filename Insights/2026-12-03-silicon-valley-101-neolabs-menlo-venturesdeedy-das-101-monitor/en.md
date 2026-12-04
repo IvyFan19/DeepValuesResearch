@@ -10,7 +10,10 @@ source_urls:
   - title: "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】"
     url: "https://www.youtube.com/watch?v=M9jLT8Q0dXM"
 youtube: []
-podcast: []
+podcast:
+  - title: "Menlo's Deedy Das: Zero-Revenue AI Labs, $8B Exits"
+    url: "https://open.spotify.com/episode/74iC4ufZcbKxp1Rjt4b0S8"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
