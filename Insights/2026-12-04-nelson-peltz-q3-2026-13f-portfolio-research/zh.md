@@ -12,7 +12,10 @@ source_urls:
   - title: "Nelson Peltz - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Nelson_Peltz"
 youtube: []
-podcast: []
+podcast:
+  - title: "Nelson Peltz's GE Bet: 48.5% of Trian's $2.6B Portfolio | Investor Playbook"
+    url: "https://open.spotify.com/episode/41LG5363F9mauZ8GxaycfV"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

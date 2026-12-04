@@ -17,6 +17,9 @@ source_urls:
     url: "https://research.deepvalues.ai/company/tsla/"
 youtube: []
 podcast:
+  - title: "Brad Gerstner's $679.6M Tesla Buy: -493% Margin of Safety | Investor Playbook"
+    url: "https://open.spotify.com/episode/1WEjLbSFlu0bG8oF2DoVzD"
+    lang: "en"
   - title: "Gerstner砸6.8億美元買特斯拉，安全邊際竟是負493%｜投資大師心法"
     url: "https://open.spotify.com/episode/5I2wQvDXwR54ljLkkotHlK"
     lang: "zh"
