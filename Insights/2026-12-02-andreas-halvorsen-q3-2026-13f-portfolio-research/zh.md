@@ -21,6 +21,10 @@ youtube:
     url: "https://youtu.be/V1c7iGwJFdw"
     lang: "en"
     publish_at: "2026-12-03T14:00:00Z"
+  - title: "Viking清倉微軟、減碼Visa，卻砸8.18億美元新建倉萬事達卡"
+    url: "https://youtu.be/0rLr09ZjUTs"
+    lang: "zh"
+    publish_at: "2026-12-05T12:15:00Z"
 podcast:
   - title: "Halvorsen trennt sich von 35 Aktien und kauft Mastercard"
     url: "https://open.spotify.com/episode/59rQe4QGX3ANBzndPvqlyv"

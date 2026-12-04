@@ -9,7 +9,10 @@ source_urls:
   - title: "Robinhood CEO: The Real AI Winners Aren’t Who You Think"
     url: "https://www.youtube.com/watch?v=drrMoBocXZ0"
 youtube: []
-podcast: []
+podcast:
+  - title: "Anthropic估值1.5兆美元，Robinhood執行長的數學：千倍報酬不可能｜美股市場"
+    url: "https://open.spotify.com/episode/4G3XSbVFzDNhy7bScpqidm"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
