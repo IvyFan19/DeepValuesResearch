@@ -16,6 +16,9 @@ podcast:
   - title: "Nelson Peltz's GE Bet: 48.5% of Trian's $2.6B Portfolio | Investor Playbook"
     url: "https://open.spotify.com/episode/41LG5363F9mauZ8GxaycfV"
     lang: "en"
+  - title: "佩爾茨近半資金押奇異，再新買1.9億美元Ferguson｜投資大師心法"
+    url: "https://open.spotify.com/episode/68U82D2530ok0hRHC4xZ89"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
