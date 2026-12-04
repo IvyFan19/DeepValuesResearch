@@ -16,7 +16,10 @@ source_urls:
   - title: "Tesla (TSLA) Stock Analysis & Intrinsic Value · 26 reports"
     url: "https://research.deepvalues.ai/company/tsla/"
 youtube: []
-podcast: []
+podcast:
+  - title: "Gerstner砸6.8億美元買特斯拉，安全邊際竟是負493%｜投資大師心法"
+    url: "https://open.spotify.com/episode/5I2wQvDXwR54ljLkkotHlK"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
