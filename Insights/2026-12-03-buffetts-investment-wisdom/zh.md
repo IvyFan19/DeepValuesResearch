@@ -9,7 +9,10 @@ source_urls:
   - title: "缅怀巴菲特：人生就像滚雪球，重要的是找到很湿的雪和很长的坡"
     url: "https://www.youtube.com/watch?v=W4c6VkgT1Oo"
 youtube: []
-podcast: []
+podcast:
+  - title: "波克夏60年漲6萬倍：巴菲特從中石油、喜詩糖果到Google的護城河"
+    url: "https://open.spotify.com/episode/1ga7dG5363v1Go5HXaMAo0"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -11,7 +11,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
-youtube: []
+youtube:
+  - title: "大賣空Eisman:AI支出佔美國GDP成長至少50%，重演1999?"
+    url: "https://youtu.be/kbqZ_RKqtDg"
+    lang: "zh"
+    publish_at: "2026-12-05T08:00:00Z"
 podcast:
   - title: "Steve Eisman: AI Echoes 1999 as Google Plans $200B Capex | Investor Playbook"
     url: "https://open.spotify.com/episode/3PvgPfcvCJV3QVnuYFaIpm"
