@@ -12,7 +12,10 @@ source_urls:
   - title: "https://research.socialcapital.com/p/data-center-buildout-after-midterms"
     url: "https://research.socialcapital.com/p/data-center-buildout-after-midterms"
 youtube: []
-podcast: []
+podcast:
+  - title: "Chamath on Data Center Pushback: 41% of Planned Capacity | Investor Playbook"
+    url: "https://open.spotify.com/episode/7shoE2zCwWutakTrbed7Vm"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

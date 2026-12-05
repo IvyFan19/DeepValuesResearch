@@ -12,7 +12,10 @@ source_urls:
   - title: "Mohnish Pabrai - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mohnish_Pabrai"
 youtube: []
-podcast: []
+podcast:
+  - title: "Mohnish Pabrai: A $42 Stock With $15 a Share in Cash | Investor Playbook"
+    url: "https://open.spotify.com/episode/5UDeKZfGcgKYbpVvXjV72J"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
