@@ -13,6 +13,9 @@ podcast:
   - title: "Anthropic估值1.5兆美元，Robinhood執行長的數學：千倍報酬不可能｜美股市場"
     url: "https://open.spotify.com/episode/4G3XSbVFzDNhy7bScpqidm"
     lang: "zh"
+  - title: "Robinhood's Tenev: A 1000x Return Now Needs $1 Quadrillion | Stock Market"
+    url: "https://open.spotify.com/episode/56sGlvnRAvFWXBM5sjucWA"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

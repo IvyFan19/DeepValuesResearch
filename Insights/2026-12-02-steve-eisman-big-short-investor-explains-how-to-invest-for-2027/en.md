@@ -12,6 +12,10 @@ source_urls:
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
 youtube:
+  - title: "Steve Eisman: AI Echoes 1999 as Google Plans $200B Capex"
+    url: "https://youtu.be/3jrtodr08z0"
+    lang: "en"
+    publish_at: "2026-12-05T14:00:00Z"
   - title: "大賣空Eisman:AI支出佔美國GDP成長至少50%，重演1999?"
     url: "https://youtu.be/kbqZ_RKqtDg"
     lang: "zh"

@@ -11,6 +11,9 @@ podcast:
   - title: "輝達、Anthropic的算術題：AI砸4兆到5兆美元只換回3000億營收｜美股市場"
     url: "https://open.spotify.com/episode/1zPsUXnIcZFtwYXiZgSlJb"
     lang: "zh"
+  - title: "Nvidia to Anthropic: The $5T AI Bet Earning Only $300B | Stock Market"
+    url: "https://open.spotify.com/episode/3P1eXHkpD8XFkOJKi3Zbao"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

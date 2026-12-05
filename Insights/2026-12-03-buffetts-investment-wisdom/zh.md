@@ -10,6 +10,9 @@ source_urls:
     url: "https://www.youtube.com/watch?v=W4c6VkgT1Oo"
 youtube: []
 podcast:
+  - title: "Berkshire's 60,000x Return: The Float Engine Buffett Built"
+    url: "https://open.spotify.com/episode/6a3PlQdoXSkXEAfeYBFBav"
+    lang: "en"
   - title: "波克夏60年漲6萬倍：巴菲特從中石油、喜詩糖果到Google的護城河"
     url: "https://open.spotify.com/episode/1ga7dG5363v1Go5HXaMAo0"
     lang: "zh"

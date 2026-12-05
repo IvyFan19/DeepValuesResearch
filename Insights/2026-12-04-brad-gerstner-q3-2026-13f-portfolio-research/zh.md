@@ -15,7 +15,11 @@ source_urls:
     url: "https://research.deepvalues.ai/company/qcom/"
   - title: "Tesla (TSLA) Stock Analysis & Intrinsic Value · 26 reports"
     url: "https://research.deepvalues.ai/company/tsla/"
-youtube: []
+youtube:
+  - title: "Brad Gerstner's $679.6M Tesla Buy: -493% Margin of Safety"
+    url: "https://youtu.be/bzep0EYv0eU"
+    lang: "en"
+    publish_at: "2026-12-05T17:30:00Z"
 podcast:
   - title: "Brad Gerstner's $679.6M Tesla Buy: -493% Margin of Safety | Investor Playbook"
     url: "https://open.spotify.com/episode/1WEjLbSFlu0bG8oF2DoVzD"

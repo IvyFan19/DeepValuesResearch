@@ -9,7 +9,13 @@ source_urls:
   - title: "God Coded, Episode 1: Elon Musk: Tesla and SpaceX Founder on God, AI, and the Future of Humanity"
     url: "https://www.youtube.com/watch?v=-c2zvob2TN0"
 youtube: []
-podcast: []
+podcast:
+  - title: "Elon Musk: Is Humanity Just a Bootloader for AI?"
+    url: "https://open.spotify.com/episode/7f1W9HNVj0niJNOnk4vWre"
+    lang: "en"
+  - title: "馬斯克：人類只是超級AI的開機程式？他為何仍要當人類隊長"
+    url: "https://open.spotify.com/episode/6lm2OwcBwHakv7n4LNu1lo"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
