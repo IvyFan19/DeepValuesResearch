@@ -9,7 +9,10 @@ source_urls:
   - title: "Warren Buffett 'Secure Enough to Share Praise': Oaktree's Howard Marks on Buffett's Legacy"
     url: "https://www.youtube.com/watch?v=JHPOqjJTj-s"
 youtube: []
-podcast: []
+podcast:
+  - title: "Howard Marks: Why Buffett Gave Oaktree His Enron Debt Vote"
+    url: "https://open.spotify.com/episode/1DVn5S3HBU5XFVpjI9gOgn"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
