@@ -13,7 +13,11 @@ source_urls:
   - title: "DeepValues valuation worksheet: CRM, prepared 202…"
   - title: "Document"
     url: "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
-youtube: []
+youtube:
+  - title: "Salesforce舉債買回250億美元庫藏股：債務半年暴增至393億"
+    url: "https://youtu.be/lyYnB5sX29I"
+    lang: "zh"
+    publish_at: "2026-12-06T12:15:00Z"
 podcast:
   - title: "Salesforce (CRM) — Salesforce Spent $25B on Buybacks While Debt Hit $39.3B"
     url: "https://open.spotify.com/episode/6KUGAhoWZjDfvtbsgHBmu6"
