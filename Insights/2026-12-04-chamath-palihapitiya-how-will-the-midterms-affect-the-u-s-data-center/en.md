@@ -16,6 +16,9 @@ podcast:
   - title: "Chamath on Data Center Pushback: 41% of Planned Capacity | Investor Playbook"
     url: "https://open.spotify.com/episode/7shoE2zCwWutakTrbed7Vm"
     lang: "en"
+  - title: "查馬斯：41場公投40場擋資料中心，專案債利差增幅近8倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/6bawpUvpcWu0sz9M9CfDvS"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

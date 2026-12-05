@@ -16,6 +16,9 @@ podcast:
   - title: "Mohnish Pabrai: A $42 Stock With $15 a Share in Cash | Investor Playbook"
     url: "https://open.spotify.com/episode/5UDeKZfGcgKYbpVvXjV72J"
     lang: "en"
+  - title: "帕布萊嫌輝達太難算：IPSCO股價42美元，兩年拿回30美元｜投資大師心法"
+    url: "https://open.spotify.com/episode/2Le1DJadgNOdVTdeWYQOPF"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
