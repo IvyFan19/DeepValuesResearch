@@ -14,7 +14,10 @@ source_urls:
   - title: "Lennar (LEN) Stock Analysis & Intrinsic Value · 3 reports"
     url: "https://research.deepvalues.ai/company/len/"
 youtube: []
-podcast: []
+podcast:
+  - title: "格林伯格砸2.8億美元建倉Intuit，卻狂砍Lennar 73%｜投資大師心法"
+    url: "https://open.spotify.com/episode/2wawNsKCWOPqEOvqog0z88"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

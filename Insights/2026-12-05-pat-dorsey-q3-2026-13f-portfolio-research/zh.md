@@ -14,7 +14,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0001398344-26-020103"
     url: "https://www.sec.gov/Archives/edgar/data/1671657/000139834426020103/0001398344-26-020103-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "多爾西砸2.41億美元新建倉Veeva，同時清倉丹納赫｜投資大師心法"
+    url: "https://open.spotify.com/episode/25xutxCNbq6euA6Oovux7g"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -9,7 +9,10 @@ source_urls:
   - title: "缅怀巴菲特：人生就像滚雪球，重要的是找到很湿的雪和很长的坡"
     url: "https://www.youtube.com/watch?v=W4c6VkgT1Oo"
 youtube: []
-podcast: []
+podcast:
+  - title: "Buffett Bought Berkshire Out of Spite Over 12.5 Cents"
+    url: "https://open.spotify.com/episode/14WZa41RY0uLMCsVaKZI13"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
