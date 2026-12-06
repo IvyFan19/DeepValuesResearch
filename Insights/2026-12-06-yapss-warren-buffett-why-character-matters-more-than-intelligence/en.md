@@ -14,6 +14,9 @@ podcast:
   - title: "Buffett's 10% Bet: Why Integrity Beats a High IQ"
     url: "https://open.spotify.com/episode/0xZjnk8TlO6e0qhnGbvrlE"
     lang: "en"
+  - title: "巴菲特的10%同學遊戲：不選智商最高，選最誠實的人"
+    url: "https://open.spotify.com/episode/4EXVTqkgYlnhDA4teckCIT"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
