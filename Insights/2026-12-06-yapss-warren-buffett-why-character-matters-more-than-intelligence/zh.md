@@ -10,7 +10,10 @@ source_urls:
   - title: "Warren Buffett: Why Character Matters More Than Intelligence | University of Florida 1998"
     url: "https://www.youtube.com/watch?v=d1S7Omfzd1I"
 youtube: []
-podcast: []
+podcast:
+  - title: "Buffett's 10% Bet: Why Integrity Beats a High IQ"
+    url: "https://open.spotify.com/episode/0xZjnk8TlO6e0qhnGbvrlE"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

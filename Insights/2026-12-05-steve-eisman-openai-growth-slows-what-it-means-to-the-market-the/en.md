@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/vyLXeCcFH1U"
     lang: "zh"
     publish_at: "2026-12-07T12:15:00Z"
+  - title: "Steve Eisman: OpenAI Stalls at $50B, $2T in Compute Deals"
+    url: "https://youtu.be/f7uwKnZtTeQ"
+    lang: "en"
+    publish_at: "2026-12-07T14:00:00Z"
 podcast:
   - title: "OpenAI營收停在500億美元：大賣空Eisman拆解2兆算力承諾｜投資大師心法"
     url: "https://open.spotify.com/episode/3EryGqllM2xkzeaCel5Bdq"
