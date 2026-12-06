@@ -15,6 +15,9 @@ source_urls:
     url: "https://research.deepvalues.ai/company/len/"
 youtube: []
 podcast:
+  - title: "Glenn Greenberg Buys $280.6M of Intuit, Cuts Lennar 73% | Investor Playbook"
+    url: "https://open.spotify.com/episode/1mRWBFjijvEvTGH9z8A9w4"
+    lang: "en"
   - title: "格林伯格砸2.8億美元建倉Intuit，卻狂砍Lennar 73%｜投資大師心法"
     url: "https://open.spotify.com/episode/2wawNsKCWOPqEOvqog0z88"
     lang: "zh"
