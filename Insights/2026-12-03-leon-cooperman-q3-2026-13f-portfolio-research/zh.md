@@ -9,7 +9,10 @@ source_urls:
   - title: "DEEPVALUES 13F WORKSHEET: Leon Cooperman (Omega A…"
   - title: "EDGAR Filing Documents for 0000945621-26-001417"
     url: "https://www.sec.gov/Archives/edgar/data/898202/000094562126001417/0000945621-26-001417-index.htm"
-youtube: []
+youtube:
+  - title: "Ashland: Cooperman sube 82% en acciones; ¿cuánto vale hoy?"
+    url: "https://youtu.be/kdR9A5eQLgw"
+    lang: "es"
 podcast:
   - title: "Ashland: Cooperman sube 82% en acciones; ¿cuánto vale hoy?"
     url: "https://open.spotify.com/episode/49FzlxW3FnGvdEpi9NGxe3"
