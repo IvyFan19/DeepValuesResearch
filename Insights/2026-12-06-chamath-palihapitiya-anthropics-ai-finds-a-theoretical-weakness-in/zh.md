@@ -12,7 +12,13 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube: []
-podcast: []
+podcast:
+  - title: "Chamath:Anthropic的AI找到後量子加密弱點，比特幣跌13%｜投資大師心法"
+    url: "https://open.spotify.com/episode/4CuB6LXTtWVMPvYgxvviWT"
+    lang: "zh"
+  - title: "Chamath on Anthropic's Quantum Find: Bitcoin Fell 13% | Investor Playbook"
+    url: "https://open.spotify.com/episode/5nd8tCGYw127mSecNIoewG"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
