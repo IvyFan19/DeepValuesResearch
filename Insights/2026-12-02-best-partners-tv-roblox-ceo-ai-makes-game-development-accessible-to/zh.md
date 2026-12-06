@@ -9,7 +9,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Roblox CEO：AI让人人都能造游戏，平台靠什么赚钱 | Roblox | AI做游戏 |大卫·巴斯祖基 | AI游戏开发 | Roblox Build | AI创作工具 | 推荐算法 |元宇宙"
     url: "https://www.youtube.com/watch?v=wOa3CNPiysI"
-youtube: []
+youtube:
+  - title: "Roblox股價暴跌逾17%:AI遊戲大爆發，玩家卻在流失"
+    url: "https://youtu.be/4n_RPRRij1U"
+    lang: "zh"
+    publish_at: "2026-12-07T04:30:00Z"
 podcast:
   - title: "Roblox（RBLX）：Roblox股價暴跌逾17%:AI遊戲大爆發，玩家卻在流失"
     url: "https://open.spotify.com/episode/1dEZQclgZJYzK3Wa9eNx2L"
