@@ -11,7 +11,11 @@ source_urls:
     url: "https://www.youtube.com/watch?v=Bh0huqOUkNI"
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
-youtube: []
+youtube:
+  - title: "OpenAI營收停在500億美元：大賣空Eisman拆解2兆算力承諾"
+    url: "https://youtu.be/vyLXeCcFH1U"
+    lang: "zh"
+    publish_at: "2026-12-07T12:15:00Z"
 podcast:
   - title: "OpenAI營收停在500億美元：大賣空Eisman拆解2兆算力承諾｜投資大師心法"
     url: "https://open.spotify.com/episode/3EryGqllM2xkzeaCel5Bdq"
