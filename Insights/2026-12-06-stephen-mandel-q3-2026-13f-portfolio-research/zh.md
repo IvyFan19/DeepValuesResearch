@@ -18,6 +18,9 @@ podcast:
   - title: "Stephen Mandel's $1.39B Amazon Buy Trades 53% Above Value | Investor Playbook"
     url: "https://open.spotify.com/episode/3y2nxzrw8grFUBWBFImT13"
     lang: "en"
+  - title: "孤松資本Mandel砸13.9億美元買亞馬遜：安全邊際負53%｜投資大師心法"
+    url: "https://open.spotify.com/episode/15IKINmPizEPCGD3E0ulI0"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
