@@ -12,7 +12,13 @@ source_urls:
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
 youtube: []
-podcast: []
+podcast:
+  - title: "OpenAI營收停在500億美元：大賣空Eisman拆解2兆算力承諾｜投資大師心法"
+    url: "https://open.spotify.com/episode/3EryGqllM2xkzeaCel5Bdq"
+    lang: "zh"
+  - title: "Steve Eisman: OpenAI Stalls at $50B, $2T in Compute Deals | Investor Playbook"
+    url: "https://open.spotify.com/episode/5UKYFZ40NHI5GbFbCTWx9p"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
