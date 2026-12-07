@@ -13,7 +13,11 @@ source_urls:
     url: "https://research.deepvalues.ai/company/dhr/"
   - title: "EDGAR Filing Documents for 0000919574-26-008115"
     url: "https://www.sec.gov/Archives/edgar/data/1061165/000091957426008115/0000919574-26-008115-index.htm"
-youtube: []
+youtube:
+  - title: "Stephen Mandel's $1.39B Amazon Buy Trades 53% Above Value"
+    url: "https://youtu.be/1unCxSD_pxo"
+    lang: "en"
+    publish_at: "2026-12-08T17:30:00Z"
 podcast:
   - title: "Stephen Mandel's $1.39B Amazon Buy Trades 53% Above Value | Investor Playbook"
     url: "https://open.spotify.com/episode/3y2nxzrw8grFUBWBFImT13"
