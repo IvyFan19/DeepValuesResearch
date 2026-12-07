@@ -16,6 +16,9 @@ podcast:
   - title: "Berkowitz's St. Joe Bet: 77.2% of a $1.55B Portfolio | Investor Playbook"
     url: "https://open.spotify.com/episode/6h9yRxyyQmSJNN36SQumSR"
     lang: "en"
+  - title: "伯克維茨把77%資金押在St. Joe一檔房產股，整季一股未動｜投資大師心法"
+    url: "https://open.spotify.com/episode/5yjxcTWLFuxk6g5Z91t0aK"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
