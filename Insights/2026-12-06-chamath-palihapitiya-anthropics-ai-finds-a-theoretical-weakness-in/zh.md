@@ -11,7 +11,11 @@ source_urls:
   - title: "Chamath Palihapitiya - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Chamath:Anthropic的AI找到後量子加密弱點，比特幣跌13%"
+    url: "https://youtu.be/ZA2v4baiS5Q"
+    lang: "zh"
+    publish_at: "2026-12-08T04:30:00Z"
 podcast:
   - title: "Chamath:Anthropic的AI找到後量子加密弱點，比特幣跌13%｜投資大師心法"
     url: "https://open.spotify.com/episode/4CuB6LXTtWVMPvYgxvviWT"
