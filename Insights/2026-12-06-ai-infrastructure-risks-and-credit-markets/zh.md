@@ -7,8 +7,15 @@ tickers: ["GOOGL", "AMZN", "MSFT", "CEG", "VST"]
 notebook_id: "6567921c-99ae-48b3-9f55-10e717da1903"
 source_urls:
   - title: "AI Infrastructure Risks"
-youtube: []
-podcast: []
+youtube:
+  - title: "Chamath報告：AI資料中心債利差擴大幅度是Amazon等巨頭7.9倍"
+    url: "https://youtu.be/7GVq2fUeRkQ"
+    lang: "zh"
+    publish_at: "2026-12-08T08:00:00Z"
+podcast:
+  - title: "Chamath報告：AI資料中心債利差擴大幅度是Amazon等巨頭7.9倍"
+    url: "https://open.spotify.com/episode/2TIQtb7ZqrqoHsBr0nX2lp"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
