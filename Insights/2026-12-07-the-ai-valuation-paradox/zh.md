@@ -7,8 +7,15 @@ tickers: ["PANW", "OKTA", "CRWD", "GOOGL", "AMZN"]
 notebook_id: "7fda8274-bcda-4844-96a0-d3d3cd268e85"
 source_urls:
   - title: "AI Valuation Paradox"
-youtube: []
-podcast: []
+youtube:
+  - title: "Chamath:AI正縮短護城河，標普500壓力測試跌40.5%"
+    url: "https://youtu.be/cSm3zf1LyD4"
+    lang: "zh"
+    publish_at: "2026-12-08T12:15:00Z"
+podcast:
+  - title: "Chamath:AI正縮短護城河，標普500壓力測試跌40.5%｜美股市場"
+    url: "https://open.spotify.com/episode/5HGrdRxN9qhTaModPkM1Kr"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
