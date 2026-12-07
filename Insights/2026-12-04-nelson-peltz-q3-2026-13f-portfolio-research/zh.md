@@ -11,7 +11,10 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1345471/000134547126000051/0001345471-26-000051-index.htm"
   - title: "Nelson Peltz - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Nelson_Peltz"
-youtube: []
+youtube:
+  - title: "Trian de Nelson Peltz: compra neta de US$162M con 8 acciones"
+    url: "https://youtu.be/sV9VfiB3uN4"
+    lang: "es"
 podcast:
   - title: "Nelson Peltz's GE Bet: 48.5% of Trian's $2.6B Portfolio | Investor Playbook"
     url: "https://open.spotify.com/episode/41LG5363F9mauZ8GxaycfV"
