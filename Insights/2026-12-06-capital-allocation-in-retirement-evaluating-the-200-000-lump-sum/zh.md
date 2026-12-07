@@ -13,6 +13,9 @@ podcast:
   - title: "$200K Mortgage at Retirement: When Paying It Off Backfires"
     url: "https://open.spotify.com/episode/0CsrFrTWrlO0aSNd7Qgy5g"
     lang: "en"
+  - title: "退休前20萬還房貸還是留現金？存銀行少1萬，若賺5%反多8800美元"
+    url: "https://open.spotify.com/episode/1rd0u3HbhPSUOPoamUIVAR"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
