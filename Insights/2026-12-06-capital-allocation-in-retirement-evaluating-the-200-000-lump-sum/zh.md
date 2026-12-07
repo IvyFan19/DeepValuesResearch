@@ -9,7 +9,10 @@ source_urls:
   - title: "美国退休养老，房贷要不要尽早还清？20万美元：先还贷VS留现金，5年差距巨大！｜美国房产｜退休规划｜美股投资 | 美国养老金退休金"
     url: "https://www.youtube.com/watch?v=JdSoA8a3Ilw"
 youtube: []
-podcast: []
+podcast:
+  - title: "$200K Mortgage at Retirement: When Paying It Off Backfires"
+    url: "https://open.spotify.com/episode/0CsrFrTWrlO0aSNd7Qgy5g"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
