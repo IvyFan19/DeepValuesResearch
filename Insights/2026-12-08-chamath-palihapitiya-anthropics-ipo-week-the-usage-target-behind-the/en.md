@@ -16,6 +16,9 @@ podcast:
   - title: "Chamath: Anthropic Needs 2.7x Usage as Token Prices Fall | Investor Playbook"
     url: "https://open.spotify.com/episode/359D3gt1ywPVHPsbujdti9"
     lang: "en"
+  - title: "Anthropic營收要翻倍：Chamath算出若降價25%，用量需達2.7倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/3Vn6sYMUyZ00SeihwnlMzZ"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
