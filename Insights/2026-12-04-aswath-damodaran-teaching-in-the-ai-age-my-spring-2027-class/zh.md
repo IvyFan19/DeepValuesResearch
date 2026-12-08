@@ -11,7 +11,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Teaching in the AI Age: My Spring 2027 Class Offerings!"
     url: "https://www.youtube.com/watch?v=NrpMuK54RbA"
-youtube: []
+youtube:
+  - title: "Damodaran開放3美元AI估值，學生得說出自己哪裡不同"
+    url: "https://youtu.be/PNC6RiCyZsg"
+    lang: "zh"
+    publish_at: "2026-12-09T12:15:00Z"
 podcast:
   - title: "Damodaran開放3美元AI估值，學生得說出自己哪裡不同｜投資大師心法"
     url: "https://open.spotify.com/episode/4HuseXcGzclWEHQO6B4fPv"
