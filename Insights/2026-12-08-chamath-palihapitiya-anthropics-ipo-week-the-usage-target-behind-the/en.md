@@ -11,7 +11,11 @@ source_urls:
   - title: "Chamath Palihapitiya - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Chamath: Anthropic Needs 2.7x Usage as Token Prices Fall"
+    url: "https://youtu.be/_UJB7Fvbcks"
+    lang: "en"
+    publish_at: "2026-12-09T17:30:00Z"
 podcast:
   - title: "Chamath: Anthropic Needs 2.7x Usage as Token Prices Fall | Investor Playbook"
     url: "https://open.spotify.com/episode/359D3gt1ywPVHPsbujdti9"
