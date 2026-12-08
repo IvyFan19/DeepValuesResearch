@@ -18,6 +18,10 @@ youtube:
     url: "https://youtu.be/1unCxSD_pxo"
     lang: "en"
     publish_at: "2026-12-08T17:30:00Z"
+  - title: "孤松資本Mandel砸13.9億美元買亞馬遜：安全邊際負53%"
+    url: "https://youtu.be/UL6Ur-o0bRQ"
+    lang: "zh"
+    publish_at: "2026-12-09T04:30:00Z"
 podcast:
   - title: "Stephen Mandel's $1.39B Amazon Buy Trades 53% Above Value | Investor Playbook"
     url: "https://open.spotify.com/episode/3y2nxzrw8grFUBWBFImT13"
