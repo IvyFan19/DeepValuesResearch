@@ -17,6 +17,9 @@ source_urls:
     url: "https://research.deepvalues.ai/company/meta/"
 youtube: []
 podcast:
+  - title: "CVNA 31.4% 담은 Robert Vinall, 줄인 META가 더 싸 보입니다"
+    url: "https://open.spotify.com/episode/3a8S4jWtrn3zpWk2Amfne6"
+    lang: "ko"
   - title: "Robert Vinall減碼被低估的Meta，卻加碼Carvana到31.4%｜投資大師心法"
     url: "https://open.spotify.com/episode/4aH0Gr6i5XRgfKwrkRmu0X"
     lang: "zh"
