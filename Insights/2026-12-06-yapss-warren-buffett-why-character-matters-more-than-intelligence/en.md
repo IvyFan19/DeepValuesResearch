@@ -14,6 +14,10 @@ youtube:
     url: "https://youtu.be/Z1xfo9mKr1E"
     lang: "en"
     publish_at: "2026-12-07T17:30:00Z"
+  - title: "巴菲特的10%同學遊戲：不選智商最高，選最誠實的人"
+    url: "https://youtu.be/9fmKwRwYgYU"
+    lang: "zh"
+    publish_at: "2026-12-09T08:00:00Z"
 podcast:
   - title: "Buffett's 10% Bet: Why Integrity Beats a High IQ"
     url: "https://open.spotify.com/episode/0xZjnk8TlO6e0qhnGbvrlE"
