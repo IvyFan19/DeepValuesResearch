@@ -9,7 +9,13 @@ source_urls:
   - title: "Howard Marks | Why Smart Investors Stop Trying to Predict the Market"
     url: "https://www.youtube.com/watch?v=-5jIgaF5-rw"
 youtube: []
-podcast: []
+podcast:
+  - title: "Howard Marks: Why Oaktree Deployed $450M a Week in a Panic | Investor Playbook"
+    url: "https://open.spotify.com/episode/03ldlT9nlSLTwugcSp4znk"
+    lang: "en"
+  - title: "霍華馬克思：買進美國最好的50家公司，抱5年竟虧逾90%｜投資大師心法"
+    url: "https://open.spotify.com/episode/2q8tV2f6zb7WqZ0k2AFHMJ"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
