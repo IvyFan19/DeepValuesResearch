@@ -10,7 +10,10 @@ source_urls:
     url: "https://www.youtube.com/watch?v=CzFFCSy1aro"
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube: []
-podcast: []
+podcast:
+  - title: "Taobao Wants AI to Finish 90% of Coding Tasks on Its Own"
+    url: "https://open.spotify.com/episode/23dyCOkYiymwolXlGQZXqY"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
