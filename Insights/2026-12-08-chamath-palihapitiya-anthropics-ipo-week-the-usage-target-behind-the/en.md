@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/_UJB7Fvbcks"
     lang: "en"
     publish_at: "2026-12-09T17:30:00Z"
+  - title: "Anthropic營收要翻倍：Chamath算出若降價25%，用量需達2.7倍"
+    url: "https://youtu.be/VRVFuzia5zU"
+    lang: "zh"
+    publish_at: "2026-12-10T12:15:00Z"
 podcast:
   - title: "Chamath: Anthropic Needs 2.7x Usage as Token Prices Fall | Investor Playbook"
     url: "https://open.spotify.com/episode/359D3gt1ywPVHPsbujdti9"
