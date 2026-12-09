@@ -15,7 +15,13 @@ source_urls:
   - title: "lulu-20261101"
     url: "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Lululemon Athletica (LULU) — Lululemon: Sales Down 8.7%, Price 68% Below Base-Case Value"
+    url: "https://open.spotify.com/episode/0yHXQunP4Z1FOD0345XTQs"
+    lang: "en"
+  - title: "Lululemon Athletica（LULU）：Lululemon美洲同店銷售暴跌19%…"
+    url: "https://open.spotify.com/episode/0MnWZ8xhPh3R3o6t9T0JF0"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
