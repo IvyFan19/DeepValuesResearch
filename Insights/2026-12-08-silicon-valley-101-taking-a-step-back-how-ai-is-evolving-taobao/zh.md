@@ -14,6 +14,9 @@ podcast:
   - title: "Taobao Wants AI to Finish 90% of Coding Tasks on Its Own"
     url: "https://open.spotify.com/episode/23dyCOkYiymwolXlGQZXqY"
     lang: "en"
+  - title: "淘寶23年系統無人能全盤掌握，專屬AI模型讓token消耗降55%"
+    url: "https://open.spotify.com/episode/4r6yCoOhMIUjtT6PdiojqH"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
