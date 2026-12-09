@@ -9,7 +9,11 @@ source_urls:
   - title: "“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？"
     url: "https://www.youtube.com/watch?v=CzFFCSy1aro"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "淘寶23年系統無人能全盤掌握，專屬AI模型讓token消耗降55%"
+    url: "https://youtu.be/Pt1n1xI2RRY"
+    lang: "zh"
+    publish_at: "2026-12-10T04:30:00Z"
 podcast:
   - title: "Taobao Wants AI to Finish 90% of Coding Tasks on Its Own"
     url: "https://open.spotify.com/episode/23dyCOkYiymwolXlGQZXqY"
