@@ -8,6 +8,10 @@ notebook_id: "0bf1e7b4-40b5-4d77-9f6d-559f6e737bed"
 source_urls:
   - title: "AI Ad Paradox"
 youtube:
+  - title: "OpenAI喊1000億美元廣告營收，字節跳動豆包卻不賣廣告位"
+    url: "https://youtu.be/S-7Wmuv9O0Y"
+    lang: "zh"
+    publish_at: "2026-12-11T12:15:00Z"
   - title: "OpenAI's $100B Ad Plan: Why ByteDance Kept Ads Out of AI"
     url: "https://youtu.be/AecW7g5ehfg"
     lang: "en"
