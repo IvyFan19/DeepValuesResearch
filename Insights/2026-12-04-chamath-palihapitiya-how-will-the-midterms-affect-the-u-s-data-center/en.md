@@ -11,7 +11,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "https://research.socialcapital.com/p/data-center-buildout-after-midterms"
     url: "https://research.socialcapital.com/p/data-center-buildout-after-midterms"
-youtube: []
+youtube:
+  - title: "Chamath on Data Center Pushback: 41% of Planned Capacity"
+    url: "https://youtu.be/Il3Psch4TZw"
+    lang: "en"
+    publish_at: "2026-12-11T14:00:00Z"
 podcast:
   - title: "Chamath on Data Center Pushback: 41% of Planned Capacity | Investor Playbook"
     url: "https://open.spotify.com/episode/7shoE2zCwWutakTrbed7Vm"
