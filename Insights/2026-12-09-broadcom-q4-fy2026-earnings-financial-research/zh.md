@@ -13,7 +13,11 @@ source_urls:
   - title: "DeepValues valuation worksheet: AVGO, prepared 20…"
   - title: "Document"
     url: "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
-youtube: []
+youtube:
+  - title: "Broadcom Stock: $45.2B Free Cash Flow Hides $8.3B Stock Pay"
+    url: "https://youtu.be/4LSbrMty5cc"
+    lang: "en"
+    publish_at: "2026-12-11T18:00:00Z"
 podcast:
   - title: "Broadcom (AVGO) — Broadcom Stock: $45.2B Free Cash Flow Hides $8.3B Stock Pay"
     url: "https://open.spotify.com/episode/2RAojfed7keCLg9kg6WWNX"
