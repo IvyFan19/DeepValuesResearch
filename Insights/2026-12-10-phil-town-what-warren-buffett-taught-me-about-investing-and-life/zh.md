@@ -16,6 +16,9 @@ podcast:
   - title: "Phil Town: Copying Warren Buffett Turned $10K Into $7M"
     url: "https://open.spotify.com/episode/1bFMIq15fUJW7N2jQfggHk"
     lang: "en"
+  - title: "巴菲特的波克夏：若1976年投入1萬美元，50年後逾1.3億美元"
+    url: "https://open.spotify.com/episode/4qtN0WlKismtMlfg2a5Dk2"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
