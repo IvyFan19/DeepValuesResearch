@@ -18,6 +18,9 @@ podcast:
   - title: "Broadcom (AVGO) — Broadcom Stock: $45.2B Free Cash Flow Hides $8.3B Stock Pay"
     url: "https://open.spotify.com/episode/2RAojfed7keCLg9kg6WWNX"
     lang: "en"
+  - title: "Broadcom（AVGO）：博通股價180美元、內在價值估115美元：客戶欠款飆到199億美元"
+    url: "https://open.spotify.com/episode/2gimpxBNtBprVqQbQlNptM"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

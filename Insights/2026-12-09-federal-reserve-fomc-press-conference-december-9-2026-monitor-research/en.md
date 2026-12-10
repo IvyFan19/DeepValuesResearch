@@ -12,7 +12,10 @@ source_urls:
   - title: "FOMC Press Conference, December 9, 2026"
     url: "https://www.youtube.com/watch?v=_R5bWNkOOVY"
 youtube: []
-podcast: []
+podcast:
+  - title: "聯準會Kevin Warsh升息至4.25%:52%品項漲幅超過3%｜美股市場"
+    url: "https://open.spotify.com/episode/0OdQ7ykVAyfSr9X5REigFN"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
