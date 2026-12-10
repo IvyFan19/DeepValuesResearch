@@ -11,7 +11,11 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Federal_Reserve"
   - title: "FOMC Press Conference, December 9, 2026"
     url: "https://www.youtube.com/watch?v=_R5bWNkOOVY"
-youtube: []
+youtube:
+  - title: "聯準會Kevin Warsh升息至4.25%:52%品項漲幅超過3%"
+    url: "https://youtu.be/3msaAwvBipU"
+    lang: "zh"
+    publish_at: "2026-12-11T04:30:00Z"
 podcast:
   - title: "聯準會Kevin Warsh升息至4.25%:52%品項漲幅超過3%｜美股市場"
     url: "https://open.spotify.com/episode/0OdQ7ykVAyfSr9X5REigFN"
