@@ -10,7 +10,10 @@ source_urls:
   - title: "日本失落了三十年，它却赢了：堂吉诃德 Don Quijote 的乱与序"
     url: "https://www.youtube.com/watch?v=FzymZNOohZE"
 youtube: []
-podcast: []
+podcast:
+  - title: "唐吉訶德股價漲逾80倍，同期日經指數只漲3倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/1vZf6AKOYYi1Atum6VGGqg"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

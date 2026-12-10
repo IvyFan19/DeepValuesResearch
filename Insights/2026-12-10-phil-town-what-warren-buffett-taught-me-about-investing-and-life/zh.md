@@ -12,7 +12,10 @@ source_urls:
   - title: "What Warren Buffett Taught Me About Investing and Life"
     url: "https://www.youtube.com/watch?v=necWzAJupCM"
 youtube: []
-podcast: []
+podcast:
+  - title: "Phil Town: Copying Warren Buffett Turned $10K Into $7M"
+    url: "https://open.spotify.com/episode/1bFMIq15fUJW7N2jQfggHk"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
