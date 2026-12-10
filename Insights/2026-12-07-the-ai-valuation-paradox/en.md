@@ -12,10 +12,17 @@ youtube:
     url: "https://youtu.be/cSm3zf1LyD4"
     lang: "zh"
     publish_at: "2026-12-08T12:15:00Z"
+  - title: "Chamath on AI Moats: The S&P 500's 40.5% Stress Test"
+    url: "https://youtu.be/PFyZ6yH2dtM"
+    lang: "en"
+    publish_at: "2026-12-11T20:00:00Z"
 podcast:
   - title: "Chamath:AI正縮短護城河，標普500壓力測試跌40.5%｜美股市場"
     url: "https://open.spotify.com/episode/5HGrdRxN9qhTaModPkM1Kr"
     lang: "zh"
+  - title: "Chamath on AI Moats: The S&P 500's 40.5% Stress Test"
+    url: "https://open.spotify.com/episode/6NNrUgDPdaFHB6is6xWPe0"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

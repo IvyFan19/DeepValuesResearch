@@ -7,8 +7,22 @@ tickers: []
 notebook_id: "973b710f-6693-4c6f-b4c0-7c39ceb3bcef"
 source_urls:
   - title: "The Next Great Companies"
-youtube: []
-podcast: []
+youtube:
+  - title: "The Next OpenAI: Why a $5B Headline Valuation Means Nothing"
+    url: "https://youtu.be/EDiAn7kljX4"
+    lang: "en"
+    publish_at: "2026-12-10T20:00:00Z"
+  - title: "OpenAI之後找2031年偉大企業：55家公司，護城河還是煙火秀？"
+    url: "https://youtu.be/lHc9GgtwOig"
+    lang: "zh"
+    publish_at: "2026-12-11T03:00:00Z"
+podcast:
+  - title: "The Next OpenAI: Why a $5B Headline Valuation Means Nothing | Value Investing"
+    url: "https://open.spotify.com/episode/4SdXHv7PWKN899IPelJz9G"
+    lang: "en"
+  - title: "OpenAI之後找2031年偉大企業：55家公司，護城河還是煙火秀？｜價值投資"
+    url: "https://open.spotify.com/episode/0UUwpHQKJDSDr7PKA1nmj2"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

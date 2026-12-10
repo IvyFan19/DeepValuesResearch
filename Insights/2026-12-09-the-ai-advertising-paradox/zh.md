@@ -7,8 +7,18 @@ tickers: []
 notebook_id: "0bf1e7b4-40b5-4d77-9f6d-559f6e737bed"
 source_urls:
   - title: "AI Ad Paradox"
-youtube: []
-podcast: []
+youtube:
+  - title: "OpenAI's $100B Ad Plan: Why ByteDance Kept Ads Out of AI"
+    url: "https://youtu.be/AecW7g5ehfg"
+    lang: "en"
+    publish_at: "2026-12-10T22:00:00Z"
+podcast:
+  - title: "OpenAI喊1000億美元廣告營收，字節跳動豆包卻不賣廣告位"
+    url: "https://open.spotify.com/episode/6KgXoc4JgVIDJ8JxTDwV00"
+    lang: "zh"
+  - title: "OpenAI's $100B Ad Plan: Why ByteDance Kept Ads Out of AI"
+    url: "https://open.spotify.com/episode/1XppkXcFPBbMojKLgGnAPA"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -8,11 +8,18 @@ notebook_id: "6567921c-99ae-48b3-9f55-10e717da1903"
 source_urls:
   - title: "AI Infrastructure Risks"
 youtube:
+  - title: "Chamath: AI Data Center Debt Risk Repriced 7.9x vs Big Tech"
+    url: "https://youtu.be/xpbSQyteaXo"
+    lang: "en"
+    publish_at: "2026-12-11T22:00:00Z"
   - title: "Chamath報告：AI資料中心債利差擴大幅度是Amazon等巨頭7.9倍"
     url: "https://youtu.be/7GVq2fUeRkQ"
     lang: "zh"
     publish_at: "2026-12-08T08:00:00Z"
 podcast:
+  - title: "Chamath: AI Data Center Debt Risk Repriced 7.9x vs Big Tech | Stock Market"
+    url: "https://open.spotify.com/episode/0JSnkrjTYAWPNJOZKmVauv"
+    lang: "en"
   - title: "Chamath報告：AI資料中心債利差擴大幅度是Amazon等巨頭7.9倍"
     url: "https://open.spotify.com/episode/2TIQtb7ZqrqoHsBr0nX2lp"
     lang: "zh"

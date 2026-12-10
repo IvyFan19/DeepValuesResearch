@@ -13,11 +13,18 @@ source_urls:
   - title: "https://www.youtube.com/watch?v=j6YrvfvcQQM"
   - title: "https://www.youtube.com/watch?v=W7pvTphFYrA"
 youtube:
+  - title: "Warsh's Fed Hikes to 4.25%: 52% of Prices Run Above 3%"
+    url: "https://youtu.be/gdhSQGdI_No"
+    lang: "en"
+    publish_at: "2026-12-10T16:00:00Z"
   - title: "聯準會華許升息一碼至4.25%:52%物價品項漲逾3%"
     url: "https://youtu.be/K3qJWUTXH2E"
     lang: "zh"
     publish_at: "2026-12-11T08:00:00Z"
 podcast:
+  - title: "Warsh's Fed Hikes to 4.25%: 52% of Prices Run Above 3%"
+    url: "https://open.spotify.com/episode/79U2vQUdttxQNOyURfBafe"
+    lang: "en"
   - title: "聯準會華許升息一碼至4.25%:52%物價品項漲逾3%｜美股市場"
     url: "https://open.spotify.com/episode/4UK1Ivz5lHw4MobvWZf6n6"
     lang: "zh"
