@@ -9,7 +9,13 @@ source_urls:
   - title: "Visions of an A.I. Future From Peter Thiel, Dario Amodei, Dwarkesh Patel | Interesting Times"
     url: "https://www.youtube.com/watch?v=gybAYcJi4fs"
 youtube: []
-podcast: []
+podcast:
+  - title: "Anthropic’s 15% GDP Growth Scenario Faces Physical Limits | AI Explained"
+    url: "https://open.spotify.com/episode/22wC4HyxREFmWmT2cAb4zv"
+    lang: "en"
+  - title: "Anthropic的AI願景：生產力躍升背後的失控風險"
+    url: "https://open.spotify.com/episode/6IGJ4XhKAA9STkVxIqmuxT"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
