@@ -15,7 +15,11 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.htm"
   - title: "META Stock Analysis & Intrinsic Value · 23 reports"
     url: "https://research.deepvalues.ai/company/meta/"
-youtube: []
+youtube:
+  - title: "Robert Vinall's Carvana Bet: $74 Price, $22.94 Value"
+    url: "https://youtu.be/OF0_HS95U0E"
+    lang: "en"
+    publish_at: "2026-12-12T18:00:00Z"
 podcast:
   - title: "CVNA 31.4% 담은 Robert Vinall, 줄인 META가 더 싸 보입니다"
     url: "https://open.spotify.com/episode/3a8S4jWtrn3zpWk2Amfne6"
