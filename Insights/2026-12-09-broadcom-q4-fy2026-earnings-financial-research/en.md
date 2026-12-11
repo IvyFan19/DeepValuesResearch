@@ -18,6 +18,10 @@ youtube:
     url: "https://youtu.be/4LSbrMty5cc"
     lang: "en"
     publish_at: "2026-12-11T18:00:00Z"
+  - title: "博通股價180美元、內在價值估115美元：客戶欠款飆到199億美元"
+    url: "https://youtu.be/AeL9wI2n0Fk"
+    lang: "zh"
+    publish_at: "2026-12-12T03:00:00Z"
 podcast:
   - title: "Broadcom (AVGO) — Broadcom Stock: $45.2B Free Cash Flow Hides $8.3B Stock Pay"
     url: "https://open.spotify.com/episode/2RAojfed7keCLg9kg6WWNX"
