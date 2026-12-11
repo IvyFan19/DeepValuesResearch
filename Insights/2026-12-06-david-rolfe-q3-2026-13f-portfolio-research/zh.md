@@ -13,7 +13,11 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/859804/000085980426000008/0000859804-26-000008-index.htm"
   - title: "META Stock Analysis & Intrinsic Value · 23 reports"
     url: "https://research.deepvalues.ai/company/meta/"
-youtube: []
+youtube:
+  - title: "David Rolfe Buys TJX 12.9% Above Value, Exits Copart"
+    url: "https://youtu.be/Zp2SuTKjk9o"
+    lang: "en"
+    publish_at: "2026-12-12T20:00:00Z"
 podcast:
   - title: "David Rolfe Buys TJX 12.9% Above Value, Exits Copart | Investor Playbook"
     url: "https://open.spotify.com/episode/2f8wxlTipQ8qIbZZ1MVv4x"
