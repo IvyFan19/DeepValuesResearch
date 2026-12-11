@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/hM3v_nsqklE"
     lang: "en"
     publish_at: "2026-12-11T16:00:00Z"
+  - title: "巴菲特的波克夏：若1976年投入1萬美元，50年後逾1.3億美元"
+    url: "https://youtu.be/8gQwhDmfbj0"
+    lang: "zh"
+    publish_at: "2026-12-12T04:30:00Z"
 podcast:
   - title: "Phil Town: Copying Warren Buffett Turned $10K Into $7M"
     url: "https://open.spotify.com/episode/1bFMIq15fUJW7N2jQfggHk"
