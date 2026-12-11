@@ -9,7 +9,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "日本失落了三十年，它却赢了：堂吉诃德 Don Quijote 的乱与序"
     url: "https://www.youtube.com/watch?v=FzymZNOohZE"
-youtube: []
+youtube:
+  - title: "唐吉訶德股價漲逾80倍，同期日經指數只漲3倍"
+    url: "https://youtu.be/9u_xu_526aE"
+    lang: "zh"
+    publish_at: "2026-12-12T12:15:00Z"
 podcast:
   - title: "唐吉訶德股價漲逾80倍，同期日經指數只漲3倍｜投資大師心法"
     url: "https://open.spotify.com/episode/1vZf6AKOYYi1Atum6VGGqg"
