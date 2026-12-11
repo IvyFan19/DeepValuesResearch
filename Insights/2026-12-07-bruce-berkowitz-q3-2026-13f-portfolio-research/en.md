@@ -11,7 +11,11 @@ source_urls:
   - title: "DEEPVALUES 13F WORKSHEET: Bruce Berkowitz (Fairho…"
   - title: "EDGAR Filing Documents for 0000919574-26-008096"
     url: "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.htm"
-youtube: []
+youtube:
+  - title: "Berkowitz's St. Joe Bet: 77.2% of a $1.55B Portfolio"
+    url: "https://youtu.be/AsddnSgyw6k"
+    lang: "en"
+    publish_at: "2026-12-12T16:00:00Z"
 podcast:
   - title: "Berkowitz's St. Joe Bet: 77.2% of a $1.55B Portfolio | Investor Playbook"
     url: "https://open.spotify.com/episode/6h9yRxyyQmSJNN36SQumSR"
