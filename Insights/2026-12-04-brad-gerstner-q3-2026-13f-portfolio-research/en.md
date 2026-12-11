@@ -20,6 +20,10 @@ youtube:
     url: "https://youtu.be/bzep0EYv0eU"
     lang: "en"
     publish_at: "2026-12-05T17:30:00Z"
+  - title: "Gerstner砸6.8億美元買特斯拉，安全邊際竟是負493%"
+    url: "https://youtu.be/nBwBgerZDWM"
+    lang: "zh"
+    publish_at: "2026-12-12T08:00:00Z"
 podcast:
   - title: "Brad Gerstner's $679.6M Tesla Buy: -493% Margin of Safety | Investor Playbook"
     url: "https://open.spotify.com/episode/1WEjLbSFlu0bG8oF2DoVzD"
