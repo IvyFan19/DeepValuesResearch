@@ -18,7 +18,10 @@ source_urls:
   - title: "Document"
     url: "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Costco Wholesale (COST) — Costco Stock: Inside Our $688.93 Intrinsic Value Estimate"
+    url: "https://open.spotify.com/episode/4ylCDZA0zwxRntMNxJDhMw"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
