@@ -14,6 +14,10 @@ youtube:
     url: "https://youtu.be/eduLVvuG820"
     lang: "zh"
     publish_at: "2026-12-04T12:15:00Z"
+  - title: "Anthropic's $2T IPO as NVIDIA Loses $2T in 30 Days"
+    url: "https://youtu.be/WbKacINaEpU"
+    lang: "en"
+    publish_at: "2026-12-12T14:00:00Z"
 podcast:
   - title: "NVIDIA（NVDA）：輝達30天蒸發2兆美元，Anthropic同日以2兆美元估值上市"
     url: "https://open.spotify.com/episode/0xXc2YZprq8xl5zrdpfzQn"
