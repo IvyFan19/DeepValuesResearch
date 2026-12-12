@@ -10,6 +10,9 @@ source_urls:
     url: "https://www.youtube.com/watch?v=2q3q40uvkY4"
 youtube: []
 podcast:
+  - title: "Alphabet (GOOGL) — Warren Buffett's $31B Alphabet Bet Meets a $75B AI Bill"
+    url: "https://open.spotify.com/episode/1gPogCKZkx6EdxfAo4W0Us"
+    lang: "en"
   - title: "Alphabet（GOOGL）：巴菲特砸逾310億美元重倉谷歌：帳上還藏2500億美元外部持股"
     url: "https://open.spotify.com/episode/1Sc36Ktmrm3fyffaGTItPT"
     lang: "zh"
