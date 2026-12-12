@@ -15,6 +15,10 @@ youtube:
     url: "https://youtu.be/er9Yn67s17I"
     lang: "zh"
     publish_at: "2026-12-13T03:00:00Z"
+  - title: "GPT vs Claude vs Gemini: $1,000 per Business, All 15 Lost"
+    url: "https://youtu.be/J4UE0ixVjQc"
+    lang: "en"
+    publish_at: "2026-12-13T16:00:00Z"
 podcast:
   - title: "GPT零訂單卻排第一：AI拿1000美元創業77小時，15家公司全虧損"
     url: "https://open.spotify.com/episode/2F4nUtxupAfr8zDfghacps"

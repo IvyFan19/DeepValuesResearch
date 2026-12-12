@@ -9,7 +9,13 @@ source_urls:
   - title: "市值2萬億的「螞蟻神教」：把180萬冊繁體書打成紙漿、請教皇談AI靈魂，達里奧兄妹到底想幹什麼？|自說自話的總裁"
     url: "https://www.youtube.com/watch?v=8bfHjNQavFU"
 youtube: []
-podcast: []
+podcast:
+  - title: "Anthropic Pulped 1.8M Books After a $1.5B Piracy Settlement | AI Explained"
+    url: "https://open.spotify.com/episode/0DmPasbqQqL1ueamVKmrY6"
+    lang: "en"
+  - title: "Anthropic市值2兆美元：180萬冊書打成紙漿，只為造AI神明"
+    url: "https://open.spotify.com/episode/6qcecP6iOHSCXbvdlGXpSt"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -9,7 +9,10 @@ source_urls:
   - title: "谷歌被严重低估了？为什么它才是AI时代的终极赢家！"
     url: "https://www.youtube.com/watch?v=2q3q40uvkY4"
 youtube: []
-podcast: []
+podcast:
+  - title: "Alphabet（GOOGL）：巴菲特砸逾310億美元重倉谷歌：帳上還藏2500億美元外部持股"
+    url: "https://open.spotify.com/episode/1Sc36Ktmrm3fyffaGTItPT"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
