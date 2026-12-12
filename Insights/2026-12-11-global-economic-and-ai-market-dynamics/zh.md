@@ -7,7 +7,11 @@ tickers: []
 notebook_id: "97e05620-2b35-499b-b909-8a183f6795f0"
 source_urls:
   - title: "12月上旬核心观点.pdf"
-youtube: []
+youtube:
+  - title: "OpenAI's $50B Run Rate and Daniel Sundheim's Nasdaq Anomaly"
+    url: "https://youtu.be/YHocOMYoXfU"
+    lang: "en"
+    publish_at: "2026-12-13T14:00:00Z"
 podcast:
   - title: "OpenAI年化營收逼近500億美元，半導體卻0%站上200日均線｜美股市場"
     url: "https://open.spotify.com/episode/3F6msaKFPTBns3Upq9i9ZY"
