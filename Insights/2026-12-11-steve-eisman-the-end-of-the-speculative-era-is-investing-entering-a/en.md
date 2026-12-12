@@ -16,6 +16,9 @@ podcast:
   - title: "Steve Eisman: Adobe Stock at 7x P/E, Growth Down to 3% | Investor Playbook"
     url: "https://open.spotify.com/episode/60W3lsHYqApSrzGAGp0fa0"
     lang: "en"
+  - title: "大賣空Steve Eisman:Adobe股價跌逾40%，本益比只剩7倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/7aj0gidZhgqbX84x2lLJhu"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
