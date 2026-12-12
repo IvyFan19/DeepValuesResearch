@@ -10,8 +10,18 @@ source_urls:
     url: "https://andonlabs.com/evals/mmm-bench"
   - title: "We gave 3 AIs $15,000 to start businesses | Make Me a Million-Bench"
     url: "https://www.youtube.com/watch?v=x4QlH5fJqAk"
-youtube: []
-podcast: []
+youtube:
+  - title: "GPT零訂單卻排第一：AI拿1000美元創業77小時，15家公司全虧損"
+    url: "https://youtu.be/er9Yn67s17I"
+    lang: "zh"
+    publish_at: "2026-12-13T03:00:00Z"
+podcast:
+  - title: "GPT零訂單卻排第一：AI拿1000美元創業77小時，15家公司全虧損"
+    url: "https://open.spotify.com/episode/2F4nUtxupAfr8zDfghacps"
+    lang: "zh"
+  - title: "GPT vs Claude vs Gemini: $1,000 per Business, All 15 Lost | AI Explained"
+    url: "https://open.spotify.com/episode/52tTeZDtx2C9ohSdn6OV1p"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
