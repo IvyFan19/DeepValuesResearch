@@ -9,7 +9,11 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "How Warren Buffett Changed Investing Forever."
     url: "https://www.youtube.com/watch?v=Kv9me8-OwH4"
-youtube: []
+youtube:
+  - title: "Warren Buffett's Apple Bet: $534B Price, $1.9T DCF Estimate"
+    url: "https://youtu.be/zls3GC2VOt8"
+    lang: "en"
+    publish_at: "2026-12-14T16:00:00Z"
 podcast:
   - title: "Warren Buffett's Apple Bet: $534B Price, $1.9T DCF Estimate"
     url: "https://open.spotify.com/episode/6xSvRIUJ2xYnGmNSrP1o8M"
