@@ -13,6 +13,9 @@ podcast:
   - title: "Warren Buffett's Berkshire Hathaway: $990 to $867,000"
     url: "https://open.spotify.com/episode/0T9PNBfxBnJu69OnwNkV3J"
     lang: "en"
+  - title: "波克夏股票每股990美元抱43年到86.7萬美元：比爾蓋茲拆音響的偏執｜投資大師心法"
+    url: "https://open.spotify.com/episode/5RSFe4RQSUGiWyX5OtWRD2"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
