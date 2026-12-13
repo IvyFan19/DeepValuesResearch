@@ -9,7 +9,10 @@ source_urls:
   - title: "Priceless Lessons From Warren Buffett, Michael Moritz & More w/ William Green"
     url: "https://www.youtube.com/watch?v=ZECclJiSLgI"
 youtube: []
-podcast: []
+podcast:
+  - title: "Warren Buffett's Berkshire Hathaway: $990 to $867,000"
+    url: "https://open.spotify.com/episode/0T9PNBfxBnJu69OnwNkV3J"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
