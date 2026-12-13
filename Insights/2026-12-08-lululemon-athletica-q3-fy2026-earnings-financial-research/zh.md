@@ -15,6 +15,10 @@ source_urls:
   - title: "lulu-20261101"
     url: "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
 youtube:
+  - title: "Lululemon: Sales Down 8.7%, Price 68% Below Base-Case Value"
+    url: "https://youtu.be/r4TCEa4MUP0"
+    lang: "en"
+    publish_at: "2026-12-14T01:30:00Z"
   - title: "Lululemon: ventas caen 8.7% y cotiza 68% bajo valor base"
     url: "https://youtu.be/r3fcxizrL6o"
     lang: "es"

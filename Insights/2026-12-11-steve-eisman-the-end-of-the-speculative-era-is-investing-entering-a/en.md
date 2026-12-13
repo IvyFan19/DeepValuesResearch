@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/bwWa7FX0Zto"
     lang: "en"
     publish_at: "2026-12-14T14:00:00Z"
+  - title: "大賣空Steve Eisman:Adobe股價跌逾40%，本益比只剩7倍"
+    url: "https://youtu.be/iNJnvKe-GzI"
+    lang: "zh"
+    publish_at: "2026-12-14T12:15:00Z"
 podcast:
   - title: "Steve Eisman: Adobe Stock at 7x P/E, Growth Down to 3% | Investor Playbook"
     url: "https://open.spotify.com/episode/60W3lsHYqApSrzGAGp0fa0"

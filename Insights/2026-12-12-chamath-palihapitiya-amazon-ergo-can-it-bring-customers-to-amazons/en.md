@@ -11,7 +11,11 @@ source_urls:
   - title: "Chamath Palihapitiya - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Amazon Spent $172B: Chamath Palihapitiya on Why Ergo Is Free"
+    url: "https://youtu.be/ZOhJkEjjhcc"
+    lang: "en"
+    publish_at: "2026-12-14T18:00:00Z"
 podcast:
   - title: "Amazon Spent $172B: Chamath Palihapitiya on Why Ergo Is Free | AI Explained"
     url: "https://open.spotify.com/episode/2EJZnbE1zkNbLANAMxNl9V"

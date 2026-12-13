@@ -14,6 +14,10 @@ youtube:
     url: "https://youtu.be/zls3GC2VOt8"
     lang: "en"
     publish_at: "2026-12-14T16:00:00Z"
+  - title: "巴菲特2016年買蘋果：內在價值算出1.9兆，市值只有5340億美元"
+    url: "https://youtu.be/gl-iLeTYqg8"
+    lang: "zh"
+    publish_at: "2026-12-14T04:30:00Z"
 podcast:
   - title: "Warren Buffett's Apple Bet: $534B Price, $1.9T DCF Estimate"
     url: "https://open.spotify.com/episode/6xSvRIUJ2xYnGmNSrP1o8M"
