@@ -9,7 +9,13 @@ source_urls:
   - title: "The Warren Buffett Episode"
     url: "https://www.youtube.com/watch?v=K6cxUuo50Fo"
 youtube: []
-podcast: []
+podcast:
+  - title: "Warren Buffett Made 99% of His Wealth After 60: The Cost"
+    url: "https://open.spotify.com/episode/73rEy3nDOGs8eFImKvJ0BH"
+    lang: "en"
+  - title: "華倫巴菲特99%淨資產來自60歲後：能複製的是什麼"
+    url: "https://open.spotify.com/episode/6Oig1eqgMzdn4Ifek0aks3"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
