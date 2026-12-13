@@ -10,7 +10,13 @@ source_urls:
   - title: "How Warren Buffett Changed Investing Forever."
     url: "https://www.youtube.com/watch?v=Kv9me8-OwH4"
 youtube: []
-podcast: []
+podcast:
+  - title: "Warren Buffett's Apple Bet: $534B Price, $1.9T DCF Estimate"
+    url: "https://open.spotify.com/episode/6xSvRIUJ2xYnGmNSrP1o8M"
+    lang: "en"
+  - title: "巴菲特2016年買蘋果：內在價值算出1.9兆，市值只有5340億美元"
+    url: "https://open.spotify.com/episode/4lWrl0Id4Q1ayx8uTeXsvu"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
