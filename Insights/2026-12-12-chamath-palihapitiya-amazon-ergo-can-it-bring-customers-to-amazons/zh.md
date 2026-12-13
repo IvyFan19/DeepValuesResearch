@@ -12,7 +12,13 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube: []
-podcast: []
+podcast:
+  - title: "Amazon Spent $172B: Chamath Palihapitiya on Why Ergo Is Free | AI Explained"
+    url: "https://open.spotify.com/episode/2EJZnbE1zkNbLANAMxNl9V"
+    lang: "en"
+  - title: "亞馬遜140萬顆晶片，Anthropic占逾100萬…"
+    url: "https://open.spotify.com/episode/1YRfG4pe20leXJRFKnT0UA"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
