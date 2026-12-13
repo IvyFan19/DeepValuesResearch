@@ -7,7 +7,13 @@ tickers: []
 notebook_id: "99714434-6cd9-4ee5-8164-7c270625d659"
 source_urls: []
 youtube: []
-podcast: []
+podcast:
+  - title: "If Warren Buffett Fell at 95: 10x the Energy a Hip Can Take"
+    url: "https://open.spotify.com/episode/3juVcATmi1ike0cKZpSQ5O"
+    lang: "en"
+  - title: "假如巴菲特95歲摔斷大腿骨：頭3個月死亡風險高出5到8倍"
+    url: "https://open.spotify.com/episode/4veoFK0tS6R6NSpELTmZ21"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
