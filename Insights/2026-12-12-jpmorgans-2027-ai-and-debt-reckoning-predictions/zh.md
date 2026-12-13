@@ -8,7 +8,11 @@ notebook_id: "3d6eb960-c744-4244-8096-94841d9d0f63"
 source_urls:
   - title: "摩根大通高管5大预测：AI热潮的清算时刻​ | 摩根大通 | 迈克尔·塞姆巴莱斯特 | AI资本开支 | 信用利差 | 债务清算 | 2027预测 | 安全与韧性 | 英伟达 | 开放权重模型"
     url: "https://www.youtube.com/watch?v=vuI6v29Nx_o"
-youtube: []
+youtube:
+  - title: "輝達股票便宜還是價值陷阱？摩根大通Michael Cembalest"
+    url: "https://youtu.be/acPp8IAV8nA"
+    lang: "zh"
+    publish_at: "2026-12-14T03:00:00Z"
 podcast:
   - title: "輝達股票便宜還是價值陷阱？摩根大通Michael Cembalest｜美股市場"
     url: "https://open.spotify.com/episode/3glSUEs5zZAiDJLZxZmLHU"
