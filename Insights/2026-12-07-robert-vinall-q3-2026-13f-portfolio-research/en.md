@@ -16,6 +16,10 @@ source_urls:
   - title: "META Stock Analysis & Intrinsic Value · 23 reports"
     url: "https://research.deepvalues.ai/company/meta/"
 youtube:
+  - title: "Robert Vinall減碼被低估的Meta，卻加碼Carvana到31.4%"
+    url: "https://youtu.be/ay8MzmSh8Ts"
+    lang: "zh"
+    publish_at: "2026-12-15T08:00:00Z"
   - title: "Robert Vinall's Carvana Bet: $74 Price, $22.94 Value"
     url: "https://youtu.be/OF0_HS95U0E"
     lang: "en"

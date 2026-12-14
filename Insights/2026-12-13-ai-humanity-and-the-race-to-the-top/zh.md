@@ -9,7 +9,13 @@ source_urls:
   - title: "Extended Interview: Anthropic CEO Dario Amodei"
     url: "https://www.youtube.com/watch?v=drOg1MMECHI"
 youtube: []
-podcast: []
+podcast:
+  - title: "Dario Amodei: Anthropic's Founders Pledged 80% to Charity"
+    url: "https://open.spotify.com/episode/3oQujkdC7XZiy13Lnaf80m"
+    lang: "en"
+  - title: "Anthropic執行長Dario Amodei：父親病逝幾年後，C肝治癒率升到95%｜美股市場"
+    url: "https://open.spotify.com/episode/2lUnRlw0jOX5Gc2ez6NlDj"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
