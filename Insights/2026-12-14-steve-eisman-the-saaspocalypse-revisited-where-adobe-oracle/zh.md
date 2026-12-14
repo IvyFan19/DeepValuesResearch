@@ -12,11 +12,18 @@ source_urls:
   - title: "The SaaSpocalypse Revisited: Where Adobe, Oracle & ServiceNow Stand | The Real Eisman Playbook Ep 88"
     url: "https://www.youtube.com/watch?v=hefxQIDy_w0"
 youtube:
+  - title: "Steve Eisman談Adobe股價：自由現金流本益比曾跌到只剩8倍"
+    url: "https://youtu.be/qBCGULjJDkM"
+    lang: "zh"
+    publish_at: "2026-12-15T12:15:00Z"
   - title: "Steve Eisman on Why Adobe Stock Trades at 8x Free Cash Flow"
     url: "https://youtu.be/9uWoDnQzAQE"
     lang: "en"
     publish_at: "2026-12-15T01:30:00Z"
 podcast:
+  - title: "Steve Eisman談Adobe股價：自由現金流本益比曾跌到只剩8倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/5Mw82Yh8pQILQkvAqeTjWZ"
+    lang: "zh"
   - title: "Steve Eisman on Why Adobe Stock Trades at 8x Free Cash Flow | Investor Playbook"
     url: "https://open.spotify.com/episode/53RSKb8jyez2j3KjYkfzEO"
     lang: "en"

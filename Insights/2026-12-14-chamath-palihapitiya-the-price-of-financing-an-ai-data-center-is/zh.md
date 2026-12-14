@@ -16,6 +16,9 @@ youtube:
     url: "https://youtu.be/UFlofJj8USY"
     lang: "en"
 podcast:
+  - title: "Chamath Palihapitiya稱AI資料中心融資變貴｜投資大師心法"
+    url: "https://open.spotify.com/episode/4onmGyFBUIcXupOKq2GYMn"
+    lang: "zh"
   - title: "Chamath Palihapitiya on Applied Digital's 9.6% Bond Yield | Investor Playbook"
     url: "https://open.spotify.com/episode/3BnsNuZ4snl4pdaURYpCuc"
     lang: "en"
