@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/ZOhJkEjjhcc"
     lang: "en"
     publish_at: "2026-12-14T18:00:00Z"
+  - title: "亞馬遜140萬顆晶片，Anthropic占逾100萬：Chamath Palihapitiya問Ergo能"
+    url: "https://youtu.be/bHIS8GwRAS4"
+    lang: "zh"
+    publish_at: "2026-12-15T03:00:00Z"
 podcast:
   - title: "Amazon Spent $172B: Chamath Palihapitiya on Why Ergo Is Free | AI Explained"
     url: "https://open.spotify.com/episode/2EJZnbE1zkNbLANAMxNl9V"
