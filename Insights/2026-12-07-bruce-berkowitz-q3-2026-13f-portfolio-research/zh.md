@@ -16,6 +16,10 @@ youtube:
     url: "https://youtu.be/AsddnSgyw6k"
     lang: "en"
     publish_at: "2026-12-12T16:00:00Z"
+  - title: "伯克維茨把77%資金押在St. Joe一檔房產股，整季一股未動"
+    url: "https://youtu.be/jF4uY1NjWrI"
+    lang: "zh"
+    publish_at: "2026-12-15T04:30:00Z"
 podcast:
   - title: "Berkowitz's St. Joe Bet: 77.2% of a $1.55B Portfolio | Investor Playbook"
     url: "https://open.spotify.com/episode/6h9yRxyyQmSJNN36SQumSR"
