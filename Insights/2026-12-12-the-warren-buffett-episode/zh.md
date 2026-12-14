@@ -10,6 +10,9 @@ source_urls:
     url: "https://www.youtube.com/watch?v=K6cxUuo50Fo"
 youtube: []
 podcast:
+  - title: "Buffett: el 99% de su fortuna se lo debe al tiempo"
+    url: "https://open.spotify.com/episode/1757YjfukCg2lPv20UnZ14"
+    lang: "es"
   - title: "Warren Buffett Made 99% of His Wealth After 60: The Cost"
     url: "https://open.spotify.com/episode/73rEy3nDOGs8eFImKvJ0BH"
     lang: "en"
