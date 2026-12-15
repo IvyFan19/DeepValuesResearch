@@ -9,7 +9,13 @@ source_urls:
   - title: "Reid Hoffman on How AI Will Reach the Rest of the Economy"
     url: "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
 youtube: []
-podcast: []
+podcast:
+  - title: "Reid Hoffman談Anthropic執行長的25%白領預言：工程師反而更忙｜美股市場"
+    url: "https://open.spotify.com/episode/74MSkQUVQfY8OemBLm4NEw"
+    lang: "zh"
+  - title: "Reid Hoffman Says Amodei's 25% Job Bloodbath Call Was Wrong"
+    url: "https://open.spotify.com/episode/66JRVdfw4y1bma7AZV1X5m"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
