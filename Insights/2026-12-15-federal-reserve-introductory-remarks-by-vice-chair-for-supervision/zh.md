@@ -11,8 +11,21 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Federal_Reserve"
   - title: "Introductory remarks by Vice Chair for Supervision Bowman, December 15, 2026"
     url: "https://www.youtube.com/watch?v=Olk-whe0MwM"
-youtube: []
-podcast: []
+youtube:
+  - title: "Fed's Bowman: 8 Principles Put Bank Risk Over Paperwork"
+    url: "https://youtu.be/orYJG35GcTA"
+    lang: "en"
+  - title: "聯準會監管5,000家銀行控股公司，Michelle Bowman：成效不看檢查次數"
+    url: "https://youtu.be/x6IgDQmGwwA"
+    lang: "zh"
+    publish_at: "2026-12-16T04:30:00Z"
+podcast:
+  - title: "Fed's Bowman: 8 Principles Put Bank Risk Over Paperwork"
+    url: "https://open.spotify.com/episode/5zQfJZnIiTuHQUF0H8ryzL"
+    lang: "en"
+  - title: "聯準會監管5,000家銀行控股公司，Michelle Bowman：成效不看檢查次數｜美股市場"
+    url: "https://open.spotify.com/episode/2uxyHShsoS1UuKEWXRVLGs"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
