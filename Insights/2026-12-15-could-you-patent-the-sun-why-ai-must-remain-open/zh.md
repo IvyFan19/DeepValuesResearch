@@ -9,7 +9,13 @@ source_urls:
   - title: "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now"
     url: "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must"
 youtube: []
-podcast: []
+podcast:
+  - title: "Why Fei-Fei Li Wants AI Open: Transparency Fell 58 to 40"
+    url: "https://open.spotify.com/episode/3CshoQCYJVONWh7wIAhibi"
+    lang: "en"
+  - title: "李飛飛：AI必須保持開放，但Meta Llama 2安全防護不到200美元就被拆除"
+    url: "https://open.spotify.com/episode/2CyMRmhM63uhlKQBhHUWU0"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
