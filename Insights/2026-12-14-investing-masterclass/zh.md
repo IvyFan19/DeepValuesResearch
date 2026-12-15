@@ -9,7 +9,13 @@ source_urls:
   - title: "‘Big Short’ Investor’s 1-Hour Investing Masterclass"
     url: "https://www.youtube.com/watch?v=u8chA7LC8lU"
 youtube: []
-podcast: []
+podcast:
+  - title: "Steve Eisman: P&G at 23x Forward P/E on 3% EPS Growth | Stock Market"
+    url: "https://open.spotify.com/episode/1FcHff0jBbepxIvQCPOugs"
+    lang: "en"
+  - title: "大賣空Steve Eisman：輝達34倍預估本益比，太貴不是放空的理由｜美股市場"
+    url: "https://open.spotify.com/episode/0CCpHHN8DENzSMNyDJmUDU"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
