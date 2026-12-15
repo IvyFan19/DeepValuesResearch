@@ -11,8 +11,14 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Mohnish Pabrai - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mohnish_Pabrai"
-youtube: []
-podcast: []
+youtube:
+  - title: "Mohnish Pabrai's $650K Buffett Lunch Says His Limit Was $2M"
+    url: "https://youtu.be/W5jWq3FL7Tw"
+    lang: "en"
+podcast:
+  - title: "Mohnish Pabrai's $650K Buffett Lunch Says His Limit Was $2M"
+    url: "https://open.spotify.com/episode/6DL1QJIcKJAa0fLaTRnO91"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
