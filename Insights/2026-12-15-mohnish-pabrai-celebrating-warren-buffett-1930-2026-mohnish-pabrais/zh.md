@@ -15,10 +15,17 @@ youtube:
   - title: "Mohnish Pabrai's $650K Buffett Lunch Says His Limit Was $2M"
     url: "https://youtu.be/W5jWq3FL7Tw"
     lang: "en"
+  - title: "帕布萊與好友65萬美元標下巴菲特午餐，他的上限原是200萬美元"
+    url: "https://youtu.be/9JsXrwDl1-s"
+    lang: "zh"
+    publish_at: "2026-12-16T08:00:00Z"
 podcast:
   - title: "Mohnish Pabrai's $650K Buffett Lunch Says His Limit Was $2M"
     url: "https://open.spotify.com/episode/6DL1QJIcKJAa0fLaTRnO91"
     lang: "en"
+  - title: "帕布萊與好友65萬美元標下巴菲特午餐，他的上限原是200萬美元"
+    url: "https://open.spotify.com/episode/3AOPKl3qQxUy8dFMOxbxV3"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
