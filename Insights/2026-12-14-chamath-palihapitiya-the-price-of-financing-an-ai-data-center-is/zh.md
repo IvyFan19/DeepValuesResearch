@@ -12,6 +12,10 @@ source_urls:
   - title: "The Price of Financing an AI Data Center Is Going Up"
     url: "https://research.socialcapital.com/p/ai-data-center-financing"
 youtube:
+  - title: "Chamath Palihapitiya稱AI資料中心融資變貴"
+    url: "https://youtu.be/OFR_e0FLgEE"
+    lang: "zh"
+    publish_at: "2026-12-16T03:00:00Z"
   - title: "Chamath Palihapitiya on Applied Digital's 9.6% Bond Yield"
     url: "https://youtu.be/UFlofJj8USY"
     lang: "en"
