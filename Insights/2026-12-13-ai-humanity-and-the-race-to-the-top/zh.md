@@ -10,6 +10,9 @@ source_urls:
     url: "https://www.youtube.com/watch?v=drOg1MMECHI"
 youtube: []
 podcast:
+  - title: "Dario Amodei, da Anthropic: por que doar 80% da fortuna?"
+    url: "https://open.spotify.com/episode/26FPSWkppzceWotgRBR5Yf"
+    lang: "pt"
   - title: "Dario Amodei: Anthropic's Founders Pledged 80% to Charity"
     url: "https://open.spotify.com/episode/3oQujkdC7XZiy13Lnaf80m"
     lang: "en"
