@@ -9,7 +9,13 @@ source_urls:
   - title: "What 15 Years at Warren Buffett's Side Taught Todd Combs"
     url: "https://www.youtube.com/watch?v=YYp8i_GjTSA"
 youtube: []
-podcast: []
+podcast:
+  - title: "Todd Combs: Warren Buffett's 95% Earnings Test for Stocks"
+    url: "https://open.spotify.com/episode/0aneJdyeF42QRsMpr6RZIC"
+    lang: "en"
+  - title: "巴菲特併購不看資料室：Todd Combs稱波克夏95%靠質化分析"
+    url: "https://open.spotify.com/episode/45Ts7wJmYCbHOAIhFqO3Tb"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
