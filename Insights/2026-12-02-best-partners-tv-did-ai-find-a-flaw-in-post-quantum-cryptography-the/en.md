@@ -9,7 +9,10 @@ source_urls:
   - title: "AI找到后量子密码破绽？Anthropic四篇论文的真相 | 密码学 | 格密码| Anthropic | Claude | ML-KEM | ML-DSA | NIST | 量子算法 | Lean4"
     url: "https://www.youtube.com/watch?v=X1chTdTHC2s"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Anthropic的AI找出後量子密碼破綻：需2的1000次方次運算"
+    url: "https://youtu.be/YKjg8QPgzFY"
+    lang: "zh"
 podcast:
   - title: "Anthropic的AI找出後量子密碼破綻：需2的1000次方次運算"
     url: "https://open.spotify.com/episode/333oxMr88H9Im8MLywlEFU"
