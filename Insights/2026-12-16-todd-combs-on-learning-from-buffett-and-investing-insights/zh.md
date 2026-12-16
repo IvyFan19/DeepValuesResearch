@@ -9,7 +9,13 @@ source_urls:
   - title: "Todd Combs on Learning From Bu… - Invest Like the Best with Patrick O'Shaughnessy - Apple Podcasts"
     url: "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000807642158"
 youtube: []
-podcast: []
+podcast:
+  - title: "巴菲特舊部Todd Combs:Anthropic估值3500億美元，比600億更安全"
+    url: "https://open.spotify.com/episode/1G8yN9UARDisEXuxkScgFl"
+    lang: "zh"
+  - title: "Anthropic at $350B Beats $60B, Says Buffett Alum Todd Combs"
+    url: "https://open.spotify.com/episode/2uGB57RYvluJPbXjCsNyUN"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
