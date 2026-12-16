@@ -8,7 +8,11 @@ notebook_id: "8b35e213-a8d9-4308-b280-31bbc0c76ce4"
 source_urls:
   - title: "GitHub - facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS · GitHub"
     url: "https://github.com/facebookresearch/universal-brain/tree/main"
-youtube: []
+youtube:
+  - title: "Meta's Brain AI Model: 113,000 Hours, Moat or Dead End?"
+    url: "https://youtu.be/0RaMfi-ffVA"
+    lang: "en"
+    publish_at: "2026-12-17T15:00:00Z"
 podcast:
   - title: "Meta's Brain AI Model: 113,000 Hours, Moat or Dead End?"
     url: "https://open.spotify.com/episode/7lIT6tUbGryVTx10IDS37T"

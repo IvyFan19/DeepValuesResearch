@@ -8,7 +8,15 @@ notebook_id: "0ccea9c7-24e1-4ee5-a4e7-955f5fd73f84"
 source_urls:
   - title: "AI, Consciousness and the Future of Humanity | Mustafa Suleyman & Yuval Noah Harari"
     url: "https://www.youtube.com/watch?v=H43e72-2aAs"
-youtube: []
+youtube:
+  - title: "Yuval Noah Harari稱AI 10到20年內成隱形控制層：神不甘願做奴隸"
+    url: "https://youtu.be/6db8hfnz0v0"
+    lang: "zh"
+    publish_at: "2026-12-17T04:30:00Z"
+  - title: "Yuval Noah Harari's 10-to-1 Rule: AI Hacks Human Empathy"
+    url: "https://youtu.be/YgFRcMZbzOc"
+    lang: "en"
+    publish_at: "2026-12-16T23:00:00Z"
 podcast:
   - title: "Yuval Noah Harari稱AI 10到20年內成隱形控制層：神不甘願做奴隸"
     url: "https://open.spotify.com/episode/2COryswbJDHSPGm9B72oLA"

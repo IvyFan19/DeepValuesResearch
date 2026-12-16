@@ -8,7 +8,11 @@ notebook_id: "abb9f96c-9b9a-41b8-ba1f-61e4c4485967"
 source_urls:
   - title: "God Coded, Episode 1: Elon Musk: Tesla and SpaceX Founder on God, AI, and the Future of Humanity"
     url: "https://www.youtube.com/watch?v=-c2zvob2TN0"
-youtube: []
+youtube:
+  - title: "Elon Musk: Is Humanity Just a Bootloader for AI?"
+    url: "https://youtu.be/80KxlCQJ8YE"
+    lang: "en"
+    publish_at: "2026-12-16T15:00:00Z"
 podcast:
   - title: "Elon Musk: Is Humanity Just a Bootloader for AI?"
     url: "https://open.spotify.com/episode/7f1W9HNVj0niJNOnk4vWre"

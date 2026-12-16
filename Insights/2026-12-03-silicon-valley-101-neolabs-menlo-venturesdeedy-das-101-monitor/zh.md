@@ -13,6 +13,9 @@ youtube:
   - title: "Menlo's Deedy Das: Zero-Revenue AI Labs, $8B Exits"
     url: "https://youtu.be/AdoV1Sdw57w"
     lang: "en"
+  - title: "零營收AI新創以80億美元被收購，創投坦言沒人會算"
+    url: "https://youtu.be/1STdgRAT3Q8"
+    lang: "zh"
 podcast:
   - title: "Menlo's Deedy Das: Zero-Revenue AI Labs, $8B Exits"
     url: "https://open.spotify.com/episode/74iC4ufZcbKxp1Rjt4b0S8"
