@@ -13,6 +13,9 @@ youtube:
   - title: "Anthropic的AI找出後量子密碼破綻：需2的1000次方次運算"
     url: "https://youtu.be/YKjg8QPgzFY"
     lang: "zh"
+  - title: "Claude's 541 Pages of Math Find a Post-Quantum Flaw"
+    url: "https://youtu.be/BR9EM-IJsdY"
+    lang: "en"
 podcast:
   - title: "Anthropic的AI找出後量子密碼破綻：需2的1000次方次運算"
     url: "https://open.spotify.com/episode/333oxMr88H9Im8MLywlEFU"
