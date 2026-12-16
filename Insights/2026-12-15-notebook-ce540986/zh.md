@@ -9,8 +9,22 @@ source_urls:
   - title: "段永平投资动态"
   - title: "段永平英伟达期权策略"
   - title: "段永平茅台投资"
-youtube: []
-podcast: []
+youtube:
+  - title: "Duan Yongping's Nvidia Put: $96.70 Net Cost, Never a Trade"
+    url: "https://youtu.be/s5XiV1ksGFM"
+    lang: "en"
+    publish_at: "2026-12-16T14:00:00Z"
+  - title: "段永平輝達賣Put:29.27%報酬率只是教學，不是真實交易"
+    url: "https://youtu.be/Y6ILU3UGdq8"
+    lang: "zh"
+    publish_at: "2026-12-16T12:15:00Z"
+podcast:
+  - title: "Duan Yongping's Nvidia Put: $96.70 Net Cost, Never a Trade | Investor Playbook"
+    url: "https://open.spotify.com/episode/3WZI1znyHT9DElfQmHiMGk"
+    lang: "en"
+  - title: "段永平輝達賣Put:29.27%報酬率只是教學，不是真實交易｜投資大師心法"
+    url: "https://open.spotify.com/episode/5VirFmhhjpOfWZ00mlQHcw"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
