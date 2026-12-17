@@ -9,7 +9,10 @@ source_urls:
   - title: "Harvard Happiness Expert: Hard Truths on Finding Meaning After AI | Arthur Brooks"
     url: "https://www.youtube.com/watch?v=UdtwNNEk1y8"
 youtube: []
-podcast: []
+podcast:
+  - title: "Arthur Brooks: Why High Achievers Win and Stay Miserable | Value Investing"
+    url: "https://open.spotify.com/episode/3fOhIWa6v1LNCC5plMnH4v"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
