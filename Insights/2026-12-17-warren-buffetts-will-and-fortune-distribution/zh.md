@@ -9,7 +9,13 @@ source_urls:
   - title: "股神巴菲特遺囑公開：近1600億美元怎麼分？三個孩子每人只拿2000萬｜言選人物"
     url: "https://www.youtube.com/watch?v=dPPwpruBFpE"
 youtube: []
-podcast: []
+podcast:
+  - title: "Warren Buffett's $160B Will: Each Child Gets $20M in Cash"
+    url: "https://open.spotify.com/episode/6LkwPVqJkMbPDF5z9hIEZI"
+    lang: "en"
+  - title: "巴菲特遺囑：三個孩子掌管1500億美元，每人只拿2000萬現金"
+    url: "https://open.spotify.com/episode/65W3aZw5MSU7K3lo8IsncU"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
