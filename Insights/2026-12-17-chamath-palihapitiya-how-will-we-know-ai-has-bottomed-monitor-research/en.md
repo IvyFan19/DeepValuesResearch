@@ -11,8 +11,15 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "https://research.socialcapital.com/p/ai-second-boom"
     url: "https://research.socialcapital.com/p/ai-second-boom"
-youtube: []
-podcast: []
+youtube:
+  - title: "Chamath Palihapitiya Says OpenAI Raised at $1.25T, Not $1.4T"
+    url: "https://youtu.be/_qvsJkDpk3M"
+    lang: "en"
+    publish_at: "2026-12-18T01:30:00Z"
+podcast:
+  - title: "Chamath Palihapitiya Says OpenAI Raised at $1.25T, Not $1.4T | Investor Playbook"
+    url: "https://open.spotify.com/episode/4kwMkn56s7lyWFe5fjXqy7"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -15,8 +15,15 @@ source_urls:
   - title: "DeepValues valuation worksheet: ACN, prepared 202…"
   - title: "Document"
     url: "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
-youtube: []
-podcast: []
+youtube:
+  - title: "Accenture Stock at $213: 32.4% Below Intrinsic Value"
+    url: "https://youtu.be/BB-phvuZpWk"
+    lang: "en"
+    publish_at: "2026-12-18T14:00:00Z"
+podcast:
+  - title: "Accenture (ACN) — Accenture Stock at $213: 32.4% Below Intrinsic Value"
+    url: "https://open.spotify.com/episode/48QldhtF0vjsngKvMWzWS8"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
