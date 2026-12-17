@@ -20,10 +20,17 @@ youtube:
     url: "https://youtu.be/BB-phvuZpWk"
     lang: "en"
     publish_at: "2026-12-18T14:00:00Z"
+  - title: "Accenture股價213美元：過去十年年增近9.6%，市場只預期2.2%"
+    url: "https://youtu.be/vMKnCp1g_Ss"
+    lang: "zh"
+    publish_at: "2026-12-18T08:00:00Z"
 podcast:
   - title: "Accenture (ACN) — Accenture Stock at $213: 32.4% Below Intrinsic Value"
     url: "https://open.spotify.com/episode/48QldhtF0vjsngKvMWzWS8"
     lang: "en"
+  - title: "Accenture（ACN）：Accenture股價213美元：過去十年年增近9.6%…"
+    url: "https://open.spotify.com/episode/63JI1aasE41njnquJ4ElgI"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

@@ -12,11 +12,18 @@ source_urls:
   - title: "https://research.socialcapital.com/p/ai-second-boom"
     url: "https://research.socialcapital.com/p/ai-second-boom"
 youtube:
+  - title: "Chamath Palihapitiya:OpenAI估值降到1.25兆美元，低於原訂1.4兆"
+    url: "https://youtu.be/T1Nqz9xykt4"
+    lang: "zh"
+    publish_at: "2026-12-18T12:15:00Z"
   - title: "Chamath Palihapitiya Says OpenAI Raised at $1.25T, Not $1.4T"
     url: "https://youtu.be/_qvsJkDpk3M"
     lang: "en"
     publish_at: "2026-12-18T01:30:00Z"
 podcast:
+  - title: "Chamath Palihapitiya:OpenAI估值降到1.25兆美元…｜投資大師心法"
+    url: "https://open.spotify.com/episode/4eTOH2gfgr6LtA0DunH7Kg"
+    lang: "zh"
   - title: "Chamath Palihapitiya Says OpenAI Raised at $1.25T, Not $1.4T | Investor Playbook"
     url: "https://open.spotify.com/episode/4kwMkn56s7lyWFe5fjXqy7"
     lang: "en"
