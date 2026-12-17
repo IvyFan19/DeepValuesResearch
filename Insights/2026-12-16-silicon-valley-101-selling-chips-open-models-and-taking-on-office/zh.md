@@ -9,8 +9,20 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026"
     url: "https://www.youtube.com/watch?v=q1nro25M6wI"
-youtube: []
-podcast: []
+youtube:
+  - title: "Amazon's AWS Makes a 22% Margin on AI, Half Its Core Cloud"
+    url: "https://youtu.be/VQO-yVTNLh8"
+    lang: "en"
+  - title: "亞馬遜AWS營收增39%,148億美元自由現金流卻轉負"
+    url: "https://youtu.be/nHwSsAEIsqE"
+    lang: "zh"
+podcast:
+  - title: "Amazon's AWS Makes a 22% Margin on AI, Half Its Core Cloud"
+    url: "https://open.spotify.com/episode/3XDzuJ8Li72BNmbPpg4zJz"
+    lang: "en"
+  - title: "亞馬遜AWS營收增39%,148億美元自由現金流卻轉負｜AI 前沿"
+    url: "https://open.spotify.com/episode/3Ghiu5h7bSY3ZRRZ9byypX"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

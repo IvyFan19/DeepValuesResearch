@@ -8,7 +8,11 @@ notebook_id: "fc85bc44-c617-4702-ade2-6ab799615539"
 source_urls:
   - title: "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now"
     url: "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must"
-youtube: []
+youtube:
+  - title: "Why Fei-Fei Li Wants AI Open: Transparency Fell 58 to 40"
+    url: "https://youtu.be/TAiQlEGAMFI"
+    lang: "en"
+    publish_at: "2026-12-18T15:00:00Z"
 podcast:
   - title: "Why Fei-Fei Li Wants AI Open: Transparency Fell 58 to 40"
     url: "https://open.spotify.com/episode/3CshoQCYJVONWh7wIAhibi"

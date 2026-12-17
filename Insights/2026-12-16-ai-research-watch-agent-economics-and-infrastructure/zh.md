@@ -7,8 +7,15 @@ tickers: []
 notebook_id: "f7c35fa2-645d-4781-af71-83495cf0a0e9"
 source_urls:
   - title: "AI Research Watch"
-youtube: []
-podcast: []
+youtube:
+  - title: "Oracle Burned $24.4B as Anthropic Runs 43,000 AI Agents"
+    url: "https://youtu.be/5UuT09PYBwM"
+    lang: "en"
+    publish_at: "2026-12-17T23:00:00Z"
+podcast:
+  - title: "Oracle Burned $24.4B as Anthropic Runs 43,000 AI Agents"
+    url: "https://open.spotify.com/episode/750g6uSN5hx82yQoeP0Agw"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

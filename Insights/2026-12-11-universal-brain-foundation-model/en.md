@@ -13,6 +13,10 @@ youtube:
     url: "https://youtu.be/0RaMfi-ffVA"
     lang: "en"
     publish_at: "2026-12-17T15:00:00Z"
+  - title: "Meta開源通用大腦模型：11.3萬小時腦波資料，護城河還是純現金流出？"
+    url: "https://youtu.be/0Tk8UziuLqw"
+    lang: "zh"
+    publish_at: "2026-12-18T04:30:00Z"
 podcast:
   - title: "Meta's Brain AI Model: 113,000 Hours, Moat or Dead End?"
     url: "https://open.spotify.com/episode/7lIT6tUbGryVTx10IDS37T"
