@@ -21,6 +21,9 @@ youtube:
     lang: "en"
     publish_at: "2026-12-18T16:00:00Z"
 podcast:
+  - title: "Nike（NKE）：Nike股價34.01美元：大中華區批發營收暴跌39%"
+    url: "https://open.spotify.com/episode/7gSBM3t9p2vaE9bFiuaQTC"
+    lang: "zh"
   - title: "Nike (NKE) — Nike Stock at $34.01: 144.9% Above Intrinsic Value"
     url: "https://open.spotify.com/episode/5fbjMd4lN2ShKsCpWJD3J6"
     lang: "en"

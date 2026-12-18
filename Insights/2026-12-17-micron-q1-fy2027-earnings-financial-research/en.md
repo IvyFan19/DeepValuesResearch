@@ -15,8 +15,15 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
   - title: "mu-20260903"
     url: "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-youtube: []
-podcast: []
+youtube:
+  - title: "Micron Stock at $859.81 vs $1,938 Base-Case Intrinsic Value"
+    url: "https://youtu.be/QqUgghJKVJs"
+    lang: "en"
+    publish_at: "2026-12-18T18:00:00Z"
+podcast:
+  - title: "Micron Technology (MU) — Micron Stock at $859.81 vs $1,938 Base-Case Intrinsic Value"
+    url: "https://open.spotify.com/episode/49k2XcnTP52dboCSxYukX3"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
