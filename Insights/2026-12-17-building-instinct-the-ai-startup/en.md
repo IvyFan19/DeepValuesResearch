@@ -8,8 +8,15 @@ notebook_id: "abc9080c-e3d5-41a0-b03d-de068276041b"
 source_urls:
   - title: "Building a $10B AI Startup In Less Than A Year | Noah Shinn, Instinct"
     url: "https://www.youtube.com/watch?v=nhFOmdl9X60"
-youtube: []
-podcast: []
+youtube:
+  - title: "Instinct: The $10B AI Startup That Lives in Your Texts"
+    url: "https://youtu.be/8hOh4fwufyM"
+    lang: "en"
+    publish_at: "2026-12-19T15:00:00Z"
+podcast:
+  - title: "Instinct: The $10B AI Startup That Lives in Your Texts"
+    url: "https://open.spotify.com/episode/6bIve5ILnzWtWjq0NbOL0c"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

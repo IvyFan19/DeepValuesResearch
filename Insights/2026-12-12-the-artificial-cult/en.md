@@ -8,7 +8,11 @@ notebook_id: "9b7ebb00-0d55-4e51-b1ad-2010c3d6a077"
 source_urls:
   - title: "市值2萬億的「螞蟻神教」：把180萬冊繁體書打成紙漿、請教皇談AI靈魂，達里奧兄妹到底想幹什麼？|自說自話的總裁"
     url: "https://www.youtube.com/watch?v=8bfHjNQavFU"
-youtube: []
+youtube:
+  - title: "Anthropic Pulped 1.8M Books After a $1.5B Piracy Settlement"
+    url: "https://youtu.be/mpP03h9eois"
+    lang: "en"
+    publish_at: "2026-12-19T23:00:00Z"
 podcast:
   - title: "Anthropic Pulped 1.8M Books After a $1.5B Piracy Settlement | AI Explained"
     url: "https://open.spotify.com/episode/0DmPasbqQqL1ueamVKmrY6"

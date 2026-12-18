@@ -8,7 +8,11 @@ notebook_id: "2bbab987-f9c8-4f89-9eec-50308bdee0c4"
 source_urls:
   - title: "Visions of an A.I. Future From Peter Thiel, Dario Amodei, Dwarkesh Patel | Interesting Times"
     url: "https://www.youtube.com/watch?v=gybAYcJi4fs"
-youtube: []
+youtube:
+  - title: "Anthropic’s 15% GDP Growth Scenario Faces Physical Limits"
+    url: "https://youtu.be/rH4_tAWREe0"
+    lang: "en"
+    publish_at: "2026-12-20T15:00:00Z"
 podcast:
   - title: "Anthropic’s 15% GDP Growth Scenario Faces Physical Limits | AI Explained"
     url: "https://open.spotify.com/episode/22wC4HyxREFmWmT2cAb4zv"
