@@ -9,7 +9,13 @@ source_urls:
   - title: "If You're Starting a Business in 2027, Watch This"
     url: "https://www.youtube.com/watch?v=FuQXOnB-XUE"
 youtube: []
-podcast: []
+podcast:
+  - title: "Chamath Palihapitiya Says Ignore Rivals 99%, Fear Drift | Value Investing"
+    url: "https://open.spotify.com/episode/21TbONG8IpcHetvsbObf7L"
+    lang: "en"
+  - title: "Chamath Palihapitiya稱創辦人應99%忽視競爭者，卻坦承每天焦慮｜價值投資"
+    url: "https://open.spotify.com/episode/570cjga6R3NYiMmEiCXXSE"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
