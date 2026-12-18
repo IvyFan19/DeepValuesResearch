@@ -19,7 +19,7 @@ youtube:
   - title: "Nike股價34.01美元：大中華區批發營收暴跌39%"
     url: "https://youtu.be/oUoPwNxQOlQ"
     lang: "zh"
-    publish_at: "2026-12-19T03:00:00Z"
+    publish_at: "2026-12-26T03:00:00Z"
   - title: "Nike Stock at $34.01: 144.9% Above Intrinsic Value"
     url: "https://youtu.be/pgbbJFohtkA"
     lang: "en"
