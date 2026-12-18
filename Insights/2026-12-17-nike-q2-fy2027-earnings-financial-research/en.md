@@ -15,8 +15,15 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
   - title: "nke-20260831"
     url: "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm"
-youtube: []
-podcast: []
+youtube:
+  - title: "Nike Stock at $34.01: 144.9% Above Intrinsic Value"
+    url: "https://youtu.be/pgbbJFohtkA"
+    lang: "en"
+    publish_at: "2026-12-18T16:00:00Z"
+podcast:
+  - title: "Nike (NKE) — Nike Stock at $34.01: 144.9% Above Intrinsic Value"
+    url: "https://open.spotify.com/episode/5fbjMd4lN2ShKsCpWJD3J6"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
