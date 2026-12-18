@@ -24,6 +24,9 @@ podcast:
   - title: "Micron Technology (MU) — Micron Stock at $859.81 vs $1,938 Base-Case Intrinsic Value"
     url: "https://open.spotify.com/episode/49k2XcnTP52dboCSxYukX3"
     lang: "en"
+  - title: "Micron Technology（MU）：美光股票859美元，隱含未來五年負0.6%成長…"
+    url: "https://open.spotify.com/episode/0B1gSWYRbfwEpPzN9QD0q5"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
