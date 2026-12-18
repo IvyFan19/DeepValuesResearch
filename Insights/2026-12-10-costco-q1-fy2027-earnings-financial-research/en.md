@@ -22,10 +22,17 @@ youtube:
     url: "https://youtu.be/QhFMKQYKqpA"
     lang: "en"
     publish_at: "2026-12-13T01:30:00Z"
+  - title: "好市多133億美元特別股利：股價已定價完美未來"
+    url: "https://youtu.be/s_N51ZTg0tU"
+    lang: "zh"
+    publish_at: "2026-12-19T08:00:00Z"
 podcast:
   - title: "Costco Wholesale (COST) — Costco Stock: Inside Our $688.93 Intrinsic Value Estimate"
     url: "https://open.spotify.com/episode/4ylCDZA0zwxRntMNxJDhMw"
     lang: "en"
+  - title: "Costco Wholesale（COST）：好市多133億美元特別股利：股價已定價完美未來"
+    url: "https://open.spotify.com/episode/2WnxqPXwzFPd8UJJaHTdcM"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
