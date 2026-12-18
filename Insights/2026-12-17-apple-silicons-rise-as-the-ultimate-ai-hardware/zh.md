@@ -8,8 +8,15 @@ notebook_id: "025499c6-692f-4576-8b22-8809f8f6a2dd"
 source_urls:
   - title: "几十万的苹果电脑，怎么就成了AI时代的性价比之王？"
     url: "https://www.youtube.com/watch?v=uMKE0lwIgP0"
-youtube: []
-podcast: []
+youtube:
+  - title: "Apple's ¥199K Mac Studio: Why Enterprises Buy Four at a Time"
+    url: "https://youtu.be/LQ-jfTDWbO8"
+    lang: "en"
+    publish_at: "2026-12-18T23:00:00Z"
+podcast:
+  - title: "Apple's ¥199K Mac Studio: Why Enterprises Buy Four at a Time | AI Explained"
+    url: "https://open.spotify.com/episode/3nrir7Er57Zwq7TBBmzp4C"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
