@@ -11,8 +11,15 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "Steve Eisman - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
-youtube: []
-podcast: []
+youtube:
+  - title: "Steve Eisman on Oracle Stock: Down 40% in the AI Unwind"
+    url: "https://youtu.be/XXKiCWuJczg"
+    lang: "en"
+    publish_at: "2026-12-19T14:00:00Z"
+podcast:
+  - title: "Steve Eisman on Oracle Stock: Down 40% in the AI Unwind | Investor Playbook"
+    url: "https://open.spotify.com/episode/4v4tkzNDdkTonpkoGno9uR"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
