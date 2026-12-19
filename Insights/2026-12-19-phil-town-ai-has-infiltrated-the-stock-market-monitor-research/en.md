@@ -17,10 +17,17 @@ youtube:
     url: "https://youtu.be/eWHmM-iZnL0"
     lang: "en"
     publish_at: "2026-12-19T16:00:00Z"
+  - title: "Phil Town稱微軟大當機不是被駭：真正的外洩只損失7000美元"
+    url: "https://youtu.be/ZxzjP6JoQcc"
+    lang: "zh"
+    publish_at: "2026-12-20T04:30:00Z"
 podcast:
   - title: "Phil Town Says Outages Aren't AI Hacks: The $7,000 Breach"
     url: "https://open.spotify.com/episode/2aay5dIWRvJqE9kvxusFip"
     lang: "en"
+  - title: "Phil Town稱微軟大當機不是被駭：真正的外洩只損失7000美元｜投資大師心法"
+    url: "https://open.spotify.com/episode/0RCk6i7hsir8M0T8gxmuZT"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
