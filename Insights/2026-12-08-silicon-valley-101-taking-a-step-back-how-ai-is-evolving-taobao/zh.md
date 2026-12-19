@@ -10,9 +10,6 @@ source_urls:
     url: "https://www.youtube.com/watch?v=CzFFCSy1aro"
   - title: "DEEPVALUES MONITOR BRIEF"
 youtube:
-  - title: "Taobao Wants AI to Finish 90% of Coding Tasks on Its Own"
-    url: "https://youtu.be/BfRFBBECph0"
-    lang: "en"
   - title: "淘寶23年系統無人能全盤掌握，專屬AI模型讓token消耗降55%"
     url: "https://youtu.be/Pt1n1xI2RRY"
     lang: "zh"
