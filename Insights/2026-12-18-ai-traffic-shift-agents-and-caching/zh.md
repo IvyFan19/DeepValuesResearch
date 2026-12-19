@@ -8,8 +8,22 @@ notebook_id: "1f639176-2a46-446c-8ca3-659c70ad1b9e"
 source_urls:
   - title: "OpenRouter年度报告：Agent吃掉79% 流量，单价一年跌84%​ | State of AI2026 | Agentic | Token消耗 | 模型价格战 | 开源大模型"
     url: "https://www.youtube.com/watch?v=QdVqiiwzcgY"
-youtube: []
-podcast: []
+youtube:
+  - title: "OpenRouter報告：AI用量暴增近25倍，單價跌84%，降價只貢獻1%"
+    url: "https://youtu.be/3KFYzQaD5Mk"
+    lang: "zh"
+    publish_at: "2026-12-20T04:30:00Z"
+  - title: "AI Token Prices Fell 84%: Caching, Not a Price War"
+    url: "https://youtu.be/TRnInS9w5c0"
+    lang: "en"
+    publish_at: "2026-12-20T23:00:00Z"
+podcast:
+  - title: "OpenRouter報告：AI用量暴增近25倍，單價跌84%，降價只貢獻1%"
+    url: "https://open.spotify.com/episode/5SYJmPnof5PzWiZIwVcoov"
+    lang: "zh"
+  - title: "AI Token Prices Fell 84%: Caching, Not a Price War"
+    url: "https://open.spotify.com/episode/4HiC3DC4a8n7azl4XPWYEc"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

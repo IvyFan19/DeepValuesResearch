@@ -13,6 +13,10 @@ youtube:
     url: "https://youtu.be/LQ-jfTDWbO8"
     lang: "en"
     publish_at: "2026-12-18T23:00:00Z"
+  - title: "蘋果Mac Studio賣88萬臺幣，為何是本地AI性價比之王"
+    url: "https://youtu.be/RZg2BWulktk"
+    lang: "zh"
+    publish_at: "2026-12-20T09:30:00Z"
 podcast:
   - title: "Apple's ¥199K Mac Studio: Why Enterprises Buy Four at a Time | AI Explained"
     url: "https://open.spotify.com/episode/3nrir7Er57Zwq7TBBmzp4C"
