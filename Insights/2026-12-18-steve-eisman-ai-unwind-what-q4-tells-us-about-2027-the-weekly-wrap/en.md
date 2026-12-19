@@ -16,10 +16,17 @@ youtube:
     url: "https://youtu.be/XXKiCWuJczg"
     lang: "en"
     publish_at: "2026-12-19T14:00:00Z"
+  - title: "大賣空Steve Eisman稱AI交易大平倉：輝達跌44%、甲骨文今年跌逾40%"
+    url: "https://youtu.be/WZDV4WTgY4Y"
+    lang: "zh"
+    publish_at: "2026-12-20T03:00:00Z"
 podcast:
   - title: "Steve Eisman on Oracle Stock: Down 40% in the AI Unwind | Investor Playbook"
     url: "https://open.spotify.com/episode/4v4tkzNDdkTonpkoGno9uR"
     lang: "en"
+  - title: "大賣空Steve Eisman稱AI交易大平倉：輝達跌44%、甲骨文今年跌逾40%｜投資大師心法"
+    url: "https://open.spotify.com/episode/6FDN5IcZbX4N7qgTCr8nYG"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
