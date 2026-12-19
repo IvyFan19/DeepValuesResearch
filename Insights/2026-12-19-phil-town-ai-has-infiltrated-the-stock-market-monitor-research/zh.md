@@ -12,8 +12,15 @@ source_urls:
   - title: "Phil Town - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Phil_Town"
   - title: "PRODUCER NOTES FOR THIS EPISODE (not a topic to d…"
-youtube: []
-podcast: []
+youtube:
+  - title: "Phil Town Says Outages Aren't AI Hacks: The $7,000 Breach"
+    url: "https://youtu.be/eWHmM-iZnL0"
+    lang: "en"
+    publish_at: "2026-12-19T16:00:00Z"
+podcast:
+  - title: "Phil Town Says Outages Aren't AI Hacks: The $7,000 Breach"
+    url: "https://open.spotify.com/episode/2aay5dIWRvJqE9kvxusFip"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
