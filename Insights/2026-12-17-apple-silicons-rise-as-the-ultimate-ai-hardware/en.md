@@ -21,6 +21,9 @@ podcast:
   - title: "Apple's ¥199K Mac Studio: Why Enterprises Buy Four at a Time | AI Explained"
     url: "https://open.spotify.com/episode/3nrir7Er57Zwq7TBBmzp4C"
     lang: "en"
+  - title: "蘋果Mac Studio賣88萬臺幣，為何是本地AI性價比之王"
+    url: "https://open.spotify.com/episode/5YQS5U6tIEm8Pib6Gnq0pU"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
