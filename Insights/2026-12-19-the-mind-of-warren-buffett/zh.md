@@ -9,7 +9,13 @@ source_urls:
   - title: "#441 The Mind of Warren Buffet… - Founders - Apple Podcasts"
     url: "https://podcasts.apple.com/us/podcast/founders/id1141877104?i=1000806667403"
 youtube: []
-podcast: []
+podcast:
+  - title: "Warren Buffett's 8 Billion Marbles Test: Why He Sits Still | Value Investing"
+    url: "https://open.spotify.com/episode/1gKdfYCX8vGoF3D836U94F"
+    lang: "en"
+  - title: "巴菲特不屠龍：假設持有100%股權、100年不准賣｜價值投資"
+    url: "https://open.spotify.com/episode/57Iho1XvlQXA6FMM8jUbDB"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

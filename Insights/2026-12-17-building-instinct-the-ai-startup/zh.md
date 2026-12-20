@@ -13,10 +13,17 @@ youtube:
     url: "https://youtu.be/8hOh4fwufyM"
     lang: "en"
     publish_at: "2026-12-19T15:00:00Z"
+  - title: "Instinct靠簡訊做AI助理，稱成本每三個月降10倍：燒錢黑洞還是護城河？"
+    url: "https://youtu.be/_a_kUNvy-UA"
+    lang: "zh"
+    publish_at: "2026-12-21T04:30:00Z"
 podcast:
   - title: "Instinct: The $10B AI Startup That Lives in Your Texts"
     url: "https://open.spotify.com/episode/6bIve5ILnzWtWjq0NbOL0c"
     lang: "en"
+  - title: "Instinct靠簡訊做AI助理，稱成本每三個月降10倍：燒錢黑洞還是護城河？"
+    url: "https://open.spotify.com/episode/538mQPWlhJGB9YJ6FfGywE"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
