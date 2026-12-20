@@ -12,10 +12,17 @@ youtube:
     url: "https://youtu.be/5UuT09PYBwM"
     lang: "en"
     publish_at: "2026-12-17T23:00:00Z"
+  - title: "Oracle自由現金流負244億美元，1100億AI前期支出誰來付？"
+    url: "https://youtu.be/0ikU89Kenxk"
+    lang: "zh"
+    publish_at: "2026-12-21T09:30:00Z"
 podcast:
   - title: "Oracle Burned $24.4B as Anthropic Runs 43,000 AI Agents"
     url: "https://open.spotify.com/episode/750g6uSN5hx82yQoeP0Agw"
     lang: "en"
+  - title: "Oracle自由現金流負244億美元，1100億AI前期支出誰來付？"
+    url: "https://open.spotify.com/episode/39g7wRtFyLcap5FmwqTZEO"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

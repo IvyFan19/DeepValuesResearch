@@ -13,6 +13,10 @@ youtube:
     url: "https://youtu.be/mpP03h9eois"
     lang: "en"
     publish_at: "2026-12-19T23:00:00Z"
+  - title: "Anthropic市值2兆美元：180萬冊書打成紙漿，只為造AI神明"
+    url: "https://youtu.be/3nNN6lYUdME"
+    lang: "zh"
+    publish_at: "2026-12-23T04:30:00Z"
 podcast:
   - title: "Anthropic Pulped 1.8M Books After a $1.5B Piracy Settlement | AI Explained"
     url: "https://open.spotify.com/episode/0DmPasbqQqL1ueamVKmrY6"

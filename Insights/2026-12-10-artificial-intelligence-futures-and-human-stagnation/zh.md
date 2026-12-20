@@ -13,6 +13,10 @@ youtube:
     url: "https://youtu.be/rH4_tAWREe0"
     lang: "en"
     publish_at: "2026-12-20T15:00:00Z"
+  - title: "Anthropic的AI願景：生產力躍升背後的失控風險"
+    url: "https://youtu.be/2KfDEtd1Sxk"
+    lang: "zh"
+    publish_at: "2026-12-22T09:30:00Z"
 podcast:
   - title: "Anthropic’s 15% GDP Growth Scenario Faces Physical Limits | AI Explained"
     url: "https://open.spotify.com/episode/22wC4HyxREFmWmT2cAb4zv"
