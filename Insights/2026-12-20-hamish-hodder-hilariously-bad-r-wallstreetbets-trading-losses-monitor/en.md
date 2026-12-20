@@ -13,10 +13,17 @@ youtube:
   - title: "Reddit Stock Fell 29% on 53% Growth: One Trader Lost $4.5M"
     url: "https://youtu.be/x20IvkynVEo"
     lang: "en"
+  - title: "Reddit股票單日跌29%:Hamish Hodder盤點散戶兩週賠掉1000萬美元"
+    url: "https://youtu.be/DjLtxmQqw-0"
+    lang: "zh"
+    publish_at: "2026-12-21T03:00:00Z"
 podcast:
   - title: "Reddit Stock Fell 29% on 53% Growth: One Trader Lost $4.5M | Stock Market"
     url: "https://open.spotify.com/episode/419ADSA1KuYlU9H05NeSbp"
     lang: "en"
+  - title: "Reddit股票單日跌29%:Hamish Hodder盤點散戶兩週賠掉1000萬美元｜美股市場"
+    url: "https://open.spotify.com/episode/6XoW5fJK6TVx7hpSCMoSPw"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
