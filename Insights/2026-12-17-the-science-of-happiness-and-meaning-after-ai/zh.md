@@ -27,6 +27,9 @@ podcast:
   - title: "Arthur Brooks: Why High Achievers Win and Stay Miserable | Value Investing"
     url: "https://open.spotify.com/episode/3fOhIWa6v1LNCC5plMnH4v"
     lang: "en"
+  - title: "Arthur Brooks：狗為何比你快樂？幸福三大營養素，我們最缺「意義」｜價值投資"
+    url: "https://open.spotify.com/episode/15FW8GKLWR3PeuIQaQcpXj"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

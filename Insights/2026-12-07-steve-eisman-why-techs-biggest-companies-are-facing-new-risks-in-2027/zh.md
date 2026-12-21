@@ -16,10 +16,17 @@ youtube:
     url: "https://youtu.be/SJ2MeoTjTYY"
     lang: "en"
     publish_at: "2026-12-09T14:00:00Z"
+  - title: "大賣空Eisman點名SpaceX：衛星直連手機耗電竟達48000倍"
+    url: "https://youtu.be/Gy8cOKGlTyg"
+    lang: "zh"
+    publish_at: "2026-12-22T03:00:00Z"
 podcast:
   - title: "Steve Eisman on Big Tech: Google Search Growth Slowed to 12% | Investor Playbook"
     url: "https://open.spotify.com/episode/5LpaiNHGpHrsWGGMG7b1Er"
     lang: "en"
+  - title: "大賣空Eisman點名SpaceX：衛星直連手機耗電竟達48000倍｜投資大師心法"
+    url: "https://open.spotify.com/episode/3QCFdNGRMxIc2H3DARUe6I"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

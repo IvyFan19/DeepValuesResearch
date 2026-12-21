@@ -9,7 +9,13 @@ source_urls:
   - title: "年度亏损复盘(一)：切记莫追高"
     url: "https://www.youtube.com/watch?v=x2wW4h9S3Vo"
 youtube: []
-podcast: []
+podcast:
+  - title: "13.78% a Year for 10 Years, Then a 2.3M RMB Drawdown | Investor Playbook"
+    url: "https://open.spotify.com/episode/1ugbusBetbtCMxkErB8Rar"
+    lang: "en"
+  - title: "雪球博格老師狂賺230萬卻倒賠160萬：十年年化13%老手的一年｜投資大師心法"
+    url: "https://open.spotify.com/episode/0LAgPuIVZzmMT6eMIvJIam"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
