@@ -8,8 +8,22 @@ notebook_id: "9981632a-260e-43b1-9c71-9a6f58fea02e"
 source_urls:
   - title: "Harvard Happiness Expert: Hard Truths on Finding Meaning After AI | Arthur Brooks"
     url: "https://www.youtube.com/watch?v=UdtwNNEk1y8"
-youtube: []
+youtube:
+  - title: "Arthur Brooks餵AI分身250萬字，他說它仍算不出人生意義"
+    url: "https://youtu.be/TX6uJEkLFtI"
+    lang: "zh"
+    publish_at: "2026-12-24T04:30:00Z"
+  - title: "Arthur Brooks' AI Twin: 2.5M Words Can't Solve Happiness"
+    url: "https://youtu.be/JDLKFd5uT9Y"
+    lang: "en"
+    publish_at: "2026-12-21T23:00:00Z"
 podcast:
+  - title: "Arthur Brooks餵AI分身250萬字，他說它仍算不出人生意義"
+    url: "https://open.spotify.com/episode/2jcgWyDXapzbSbhGaJiDRk"
+    lang: "zh"
+  - title: "Arthur Brooks' AI Twin: 2.5M Words Can't Solve Happiness"
+    url: "https://open.spotify.com/episode/3VDunNKTtNfTvTLit7oZfb"
+    lang: "en"
   - title: "Arthur Brooks: Why High Achievers Win and Stay Miserable | Value Investing"
     url: "https://open.spotify.com/episode/3fOhIWa6v1LNCC5plMnH4v"
     lang: "en"
