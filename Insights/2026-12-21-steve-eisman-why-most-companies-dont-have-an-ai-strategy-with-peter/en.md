@@ -15,10 +15,17 @@ youtube:
   - title: "Steve Eisman Says AI Agents Threaten Banks' 4% Cash Sweep"
     url: "https://youtu.be/Efhui8WK_fI"
     lang: "en"
+  - title: "Steve Eisman稱銀行花10年、數十億美元整理資料，多數企業沒有AI策略"
+    url: "https://youtu.be/Sas7Q_rJ1r4"
+    lang: "zh"
+    publish_at: "2026-12-22T04:30:00Z"
 podcast:
   - title: "Steve Eisman Says AI Agents Threaten Banks' 4% Cash Sweep"
     url: "https://open.spotify.com/episode/2sYUCqv3Rsx5keMtsVs6Id"
     lang: "en"
+  - title: "Steve Eisman稱銀行花10年、數十億美元整理資料，多數企業沒有AI策略｜投資大師心法"
+    url: "https://open.spotify.com/episode/09TGQFmjU0CVxYYCOMDkq7"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
