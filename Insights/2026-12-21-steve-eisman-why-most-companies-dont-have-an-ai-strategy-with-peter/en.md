@@ -11,8 +11,14 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
   - title: "What's Really Happening Inside Companies Adopting AI | The Real Eisman Playbook Ep 89"
     url: "https://www.youtube.com/watch?v=16098Ms1WZg"
-youtube: []
-podcast: []
+youtube:
+  - title: "Steve Eisman Says AI Agents Threaten Banks' 4% Cash Sweep"
+    url: "https://youtu.be/Efhui8WK_fI"
+    lang: "en"
+podcast:
+  - title: "Steve Eisman Says AI Agents Threaten Banks' 4% Cash Sweep"
+    url: "https://open.spotify.com/episode/2sYUCqv3Rsx5keMtsVs6Id"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
