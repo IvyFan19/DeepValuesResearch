@@ -8,8 +8,15 @@ notebook_id: "9bc035c2-a23d-4460-8cfb-725afae03c59"
 source_urls:
   - title: "揭谷歌 AI 权力大洗牌内幕：谢尔盖·布林强势接管，铁腕破除公司官僚主义｜《金融时报》（《Financial Times》）深度拆解"
     url: "https://www.youtube.com/watch?v=OosRIRAPRmk"
-youtube: []
-podcast: []
+youtube:
+  - title: "Sergey Brin's Google AI Takeover: $205B Capex, $500B Wiped"
+    url: "https://youtu.be/lvUjfLv2XpI"
+    lang: "en"
+    publish_at: "2026-12-22T23:00:00Z"
+podcast:
+  - title: "Sergey Brin's Google AI Takeover: $205B Capex, $500B Wiped"
+    url: "https://open.spotify.com/episode/2ZCjcA2l9FVRcWNtriFCfI"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
