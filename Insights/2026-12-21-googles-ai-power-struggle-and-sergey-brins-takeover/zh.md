@@ -13,10 +13,17 @@ youtube:
     url: "https://youtu.be/lvUjfLv2XpI"
     lang: "en"
     publish_at: "2026-12-22T23:00:00Z"
+  - title: "Sergey Brin接管Google AI算力：資本支出2050億美元，市值單日蒸發5000億"
+    url: "https://youtu.be/rF_F1XC69-4"
+    lang: "zh"
+    publish_at: "2026-12-25T04:30:00Z"
 podcast:
   - title: "Sergey Brin's Google AI Takeover: $205B Capex, $500B Wiped"
     url: "https://open.spotify.com/episode/2ZCjcA2l9FVRcWNtriFCfI"
     lang: "en"
+  - title: "Sergey Brin接管Google AI算力：資本支出2050億美元，市值單日蒸發5000億"
+    url: "https://open.spotify.com/episode/7DSct2NHBCrRr73mVTuRZx"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
